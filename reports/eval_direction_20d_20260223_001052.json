@@ -1,0 +1,5252 @@
+[
+  {
+    "ticker": "GGAL.BA",
+    "n": 1685,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "label_distribution": {
+      "SUBE": 0.4795252225519288,
+      "BAJA": 0.26112759643916916,
+      "RANGO": 0.2593471810089021
+    },
+    "split": {
+      "train": {
+        "start": "2019-01-01",
+        "end": "2022-12-31"
+      },
+      "test": {
+        "start": "2023-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    "baseline_always_range": {
+      "all": {
+        "n": 1685,
+        "accuracy": 0.2593471810089021,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 808
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 440
+          },
+          "RANGO": {
+            "precision": 0.2593471810089021,
+            "recall": 1.0,
+            "f1": 0.411875589066918,
+            "support": 437
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.27852004110996914,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 426
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 276
+          },
+          "RANGO": {
+            "precision": 0.27852004110996914,
+            "recall": 1.0,
+            "f1": 0.43569131832797425,
+            "support": 271
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.23314606741573032,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 382
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 164
+          },
+          "RANGO": {
+            "precision": 0.23314606741573032,
+            "recall": 1.0,
+            "f1": 0.378132118451025,
+            "support": 166
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      }
+    },
+    "baseline_momentum": {
+      "all": {
+        "n": 1626,
+        "accuracy": 0.33210332103321033,
+        "macro_recall": 0.2668517422615783,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4435483870967742,
+            "recall": 0.5548549810844893,
+            "f1": 0.49299719887955185,
+            "support": 793
+          },
+          "BAJA": {
+            "precision": 0.15772870662460567,
+            "recall": 0.2457002457002457,
+            "f1": 0.19212295869356388,
+            "support": 407
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 426
+          }
+        },
+        "breakout": {
+          "precision": 0.7380073800738007,
+          "recall": 1.0,
+          "f1": 0.8492569002123143
+        }
+      },
+      "train": {
+        "n": 914,
+        "accuracy": 0.2658643326039387,
+        "macro_recall": 0.23464800296376398,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.36065573770491804,
+            "recall": 0.4282238442822384,
+            "f1": 0.39154616240266965,
+            "support": 411
+          },
+          "BAJA": {
+            "precision": 0.1572769953051643,
+            "recall": 0.2757201646090535,
+            "f1": 0.20029895366218237,
+            "support": 243
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 260
+          }
+        },
+        "breakout": {
+          "precision": 0.7155361050328227,
+          "recall": 1.0,
+          "f1": 0.8341836734693878
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.41713483146067415,
+        "macro_recall": 0.2974396628783042,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5238095238095238,
+            "recall": 0.6910994764397905,
+            "f1": 0.5959367945823927,
+            "support": 382
+          },
+          "BAJA": {
+            "precision": 0.15865384615384615,
+            "recall": 0.20121951219512196,
+            "f1": 0.1774193548387097,
+            "support": 164
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 166
+          }
+        },
+        "breakout": {
+          "precision": 0.7668539325842697,
+          "recall": 1.0,
+          "f1": 0.8680445151033387
+        }
+      }
+    },
+    "trend_rsi": {
+      "calibration": {
+        "best_params": {
+          "fast": 10,
+          "slow": 60,
+          "rsi_window": 14,
+          "rsi_low": 45.0,
+          "rsi_high": 55.0
+        },
+        "score": 0.20448050622576036
+      },
+      "all": {
+        "n": 1685,
+        "accuracy": 0.34480712166172106,
+        "macro_recall": 0.32385393001542717,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5,
+            "recall": 0.4207920792079208,
+            "f1": 0.456989247311828,
+            "support": 808
+          },
+          "BAJA": {
+            "precision": 0.15488215488215487,
+            "recall": 0.10454545454545454,
+            "f1": 0.12483039348710989,
+            "support": 440
+          },
+          "RANGO": {
+            "precision": 0.2754237288135593,
+            "recall": 0.4462242562929062,
+            "f1": 0.3406113537117904,
+            "support": 437
+          }
+        },
+        "breakout": {
+          "precision": 0.7523029682702149,
+          "recall": 0.5889423076923077,
+          "f1": 0.6606741573033709
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.3011305241521069,
+        "macro_recall": 0.3011419857003224,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.42394822006472493,
+            "recall": 0.3075117370892019,
+            "f1": 0.35646258503401357,
+            "support": 426
+          },
+          "BAJA": {
+            "precision": 0.13930348258706468,
+            "recall": 0.10144927536231885,
+            "f1": 0.11740041928721175,
+            "support": 276
+          },
+          "RANGO": {
+            "precision": 0.2894168466522678,
+            "recall": 0.4944649446494465,
+            "f1": 0.3651226158038147,
+            "support": 271
+          }
+        },
+        "breakout": {
+          "precision": 0.7313725490196078,
+          "recall": 0.5313390313390314,
+          "f1": 0.6155115511551155
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.4044943820224719,
+        "macro_recall": 0.3414487986424051,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5633423180592992,
+            "recall": 0.5471204188481675,
+            "f1": 0.5551128818061091,
+            "support": 382
+          },
+          "BAJA": {
+            "precision": 0.1875,
+            "recall": 0.10975609756097561,
+            "f1": 0.13846153846153847,
+            "support": 164
+          },
+          "RANGO": {
+            "precision": 0.24897959183673468,
+            "recall": 0.3674698795180723,
+            "f1": 0.2968369829683698,
+            "support": 166
+          }
+        },
+        "breakout": {
+          "precision": 0.7751605995717344,
+          "recall": 0.663003663003663,
+          "f1": 0.7147087857847977
+        }
+      }
+    },
+    "ml": {
+      "logreg": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.29634831460674155,
+          "macro_recall": 0.3211451347466228,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.5609756097560976,
+              "recall": 0.24083769633507854,
+              "f1": 0.336996336996337,
+              "support": 382
+            },
+            "BAJA": {
+              "precision": 0.2154696132596685,
+              "recall": 0.47560975609756095,
+              "f1": 0.2965779467680608,
+              "support": 164
+            },
+            "RANGO": {
+              "precision": 0.22043010752688172,
+              "recall": 0.2469879518072289,
+              "f1": 0.23295454545454544,
+              "support": 166
+            }
+          },
+          "breakout": {
+            "precision": 0.7623574144486692,
+            "recall": 0.7344322344322345,
+            "f1": 0.7481343283582089
+          }
+        }
+      },
+      "hgb": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.4339887640449438,
+          "macro_recall": 0.4373411151950415,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.6293436293436293,
+              "recall": 0.42670157068062825,
+              "f1": 0.5085803432137285,
+              "support": 382
+            },
+            "BAJA": {
+              "precision": 0.34051724137931033,
+              "recall": 0.4817073170731707,
+              "f1": 0.39898989898989895,
+              "support": 164
+            },
+            "RANGO": {
+              "precision": 0.3031674208144796,
+              "recall": 0.4036144578313253,
+              "f1": 0.34625322997416025,
+              "support": 166
+            }
+          },
+          "breakout": {
+            "precision": 0.7983706720977597,
+            "recall": 0.717948717948718,
+            "f1": 0.7560270009643202
+          }
+        }
+      }
+    }
+  },
+  {
+    "ticker": "YPFD.BA",
+    "n": 1685,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "label_distribution": {
+      "SUBE": 0.49970326409495547,
+      "BAJA": 0.2516320474777448,
+      "RANGO": 0.2486646884272997
+    },
+    "split": {
+      "train": {
+        "start": "2019-01-01",
+        "end": "2022-12-31"
+      },
+      "test": {
+        "start": "2023-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    "baseline_always_range": {
+      "all": {
+        "n": 1685,
+        "accuracy": 0.2486646884272997,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 842
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 424
+          },
+          "RANGO": {
+            "precision": 0.2486646884272997,
+            "recall": 1.0,
+            "f1": 0.3982889733840304,
+            "support": 419
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.2528263103802672,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 467
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 260
+          },
+          "RANGO": {
+            "precision": 0.2528263103802672,
+            "recall": 1.0,
+            "f1": 0.40360951599671857,
+            "support": 246
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.24297752808988765,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 375
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 164
+          },
+          "RANGO": {
+            "precision": 0.24297752808988765,
+            "recall": 1.0,
+            "f1": 0.39096045197740115,
+            "support": 173
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      }
+    },
+    "baseline_momentum": {
+      "all": {
+        "n": 1626,
+        "accuracy": 0.3769987699876999,
+        "macro_recall": 0.2849415799056087,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.46922390722569135,
+            "recall": 0.6461916461916462,
+            "f1": 0.5436692506459948,
+            "support": 814
+          },
+          "BAJA": {
+            "precision": 0.17227722772277226,
+            "recall": 0.20863309352517986,
+            "f1": 0.18872017353579176,
+            "support": 417
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 395
+          }
+        },
+        "breakout": {
+          "precision": 0.7570725707257072,
+          "recall": 1.0,
+          "f1": 0.8617430871543578
+        }
+      },
+      "train": {
+        "n": 914,
+        "accuracy": 0.3238512035010941,
+        "macro_recall": 0.25768830225599565,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4143356643356643,
+            "recall": 0.5398633257403189,
+            "f1": 0.4688427299703264,
+            "support": 439
+          },
+          "BAJA": {
+            "precision": 0.17251461988304093,
+            "recall": 0.233201581027668,
+            "f1": 0.19831932773109245,
+            "support": 253
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 222
+          }
+        },
+        "breakout": {
+          "precision": 0.7571115973741794,
+          "recall": 1.0,
+          "f1": 0.8617683686176837
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.4452247191011236,
+        "macro_recall": 0.31379945799458,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5264116575591985,
+            "recall": 0.7706666666666667,
+            "f1": 0.6255411255411255,
+            "support": 375
+          },
+          "BAJA": {
+            "precision": 0.17177914110429449,
+            "recall": 0.17073170731707318,
+            "f1": 0.1712538226299694,
+            "support": 164
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 173
+          }
+        },
+        "breakout": {
+          "precision": 0.7570224719101124,
+          "recall": 1.0,
+          "f1": 0.8617106314948042
+        }
+      }
+    },
+    "trend_rsi": {
+      "calibration": {
+        "best_params": {
+          "fast": 10,
+          "slow": 60,
+          "rsi_window": 14,
+          "rsi_low": 45.0,
+          "rsi_high": 55.0
+        },
+        "score": 0.22556827540767585
+      },
+      "all": {
+        "n": 1685,
+        "accuracy": 0.3370919881305638,
+        "macro_recall": 0.3139917381411017,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.46675712347354137,
+            "recall": 0.4085510688836104,
+            "f1": 0.4357188093730209,
+            "support": 842
+          },
+          "BAJA": {
+            "precision": 0.16733067729083664,
+            "recall": 0.09905660377358491,
+            "f1": 0.12444444444444444,
+            "support": 424
+          },
+          "RANGO": {
+            "precision": 0.2611190817790531,
+            "recall": 0.4343675417661098,
+            "f1": 0.32616487455197135,
+            "support": 419
+          }
+        },
+        "breakout": {
+          "precision": 0.7601214574898786,
+          "recall": 0.5932069510268563,
+          "f1": 0.6663708961845607
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.30832476875642345,
+        "macro_recall": 0.30485039498723104,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4293628808864266,
+            "recall": 0.33190578158458245,
+            "f1": 0.37439613526570054,
+            "support": 467
+          },
+          "BAJA": {
+            "precision": 0.19745222929936307,
+            "recall": 0.11923076923076924,
+            "f1": 0.14868105515587532,
+            "support": 260
+          },
+          "RANGO": {
+            "precision": 0.25054945054945055,
+            "recall": 0.4634146341463415,
+            "f1": 0.32524964336661916,
+            "support": 246
+          }
+        },
+        "breakout": {
+          "precision": 0.7451737451737451,
+          "recall": 0.530949105914718,
+          "f1": 0.6200803212851405
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.37640449438202245,
+        "macro_recall": 0.32137891818224545,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5026595744680851,
+            "recall": 0.504,
+            "f1": 0.5033288948069241,
+            "support": 375
+          },
+          "BAJA": {
+            "precision": 0.11702127659574468,
+            "recall": 0.06707317073170732,
+            "f1": 0.08527131782945736,
+            "support": 164
+          },
+          "RANGO": {
+            "precision": 0.2809917355371901,
+            "recall": 0.3930635838150289,
+            "f1": 0.327710843373494,
+            "support": 173
+          }
+        },
+        "breakout": {
+          "precision": 0.776595744680851,
+          "recall": 0.6771799628942486,
+          "f1": 0.7234886025768087
+        }
+      }
+    },
+    "ml": {
+      "logreg": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.3792134831460674,
+          "macro_recall": 0.3978294406065448,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.7298850574712644,
+              "recall": 0.33866666666666667,
+              "f1": 0.46265938069216755,
+              "support": 375
+            },
+            "BAJA": {
+              "precision": 0.2947019867549669,
+              "recall": 0.5426829268292683,
+              "f1": 0.38197424892703863,
+              "support": 164
+            },
+            "RANGO": {
+              "precision": 0.2288135593220339,
+              "recall": 0.31213872832369943,
+              "f1": 0.26405867970660146,
+              "support": 173
+            }
+          },
+          "breakout": {
+            "precision": 0.75,
+            "recall": 0.6623376623376623,
+            "f1": 0.7034482758620688
+          }
+        }
+      },
+      "hgb": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.4199438202247191,
+          "macro_recall": 0.33975763272083587,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.5395348837209303,
+              "recall": 0.6186666666666667,
+              "f1": 0.5763975155279505,
+              "support": 375
+            },
+            "BAJA": {
+              "precision": 0.267515923566879,
+              "recall": 0.25609756097560976,
+              "f1": 0.26168224299065423,
+              "support": 164
+            },
+            "RANGO": {
+              "precision": 0.2,
+              "recall": 0.14450867052023122,
+              "f1": 0.16778523489932884,
+              "support": 173
+            }
+          },
+          "breakout": {
+            "precision": 0.747870528109029,
+            "recall": 0.8144712430426716,
+            "f1": 0.7797513321492007
+          }
+        }
+      }
+    }
+  },
+  {
+    "ticker": "PAMP.BA",
+    "n": 1685,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "label_distribution": {
+      "SUBE": 0.5459940652818991,
+      "BAJA": 0.18575667655786351,
+      "RANGO": 0.26824925816023737
+    },
+    "split": {
+      "train": {
+        "start": "2019-01-01",
+        "end": "2022-12-31"
+      },
+      "test": {
+        "start": "2023-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    "baseline_always_range": {
+      "all": {
+        "n": 1685,
+        "accuracy": 0.26824925816023737,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 920
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 313
+          },
+          "RANGO": {
+            "precision": 0.26824925816023737,
+            "recall": 1.0,
+            "f1": 0.42302292934019653,
+            "support": 452
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.2949640287769784,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 500
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 186
+          },
+          "RANGO": {
+            "precision": 0.2949640287769784,
+            "recall": 1.0,
+            "f1": 0.45555555555555555,
+            "support": 287
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.23174157303370788,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 420
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 127
+          },
+          "RANGO": {
+            "precision": 0.23174157303370788,
+            "recall": 1.0,
+            "f1": 0.3762827822120867,
+            "support": 165
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      }
+    },
+    "baseline_momentum": {
+      "all": {
+        "n": 1626,
+        "accuracy": 0.4354243542435424,
+        "macro_recall": 0.3011475418529301,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5297906602254429,
+            "recall": 0.7222832052689352,
+            "f1": 0.6112401300510915,
+            "support": 911
+          },
+          "BAJA": {
+            "precision": 0.13020833333333334,
+            "recall": 0.18115942028985507,
+            "f1": 0.15151515151515152,
+            "support": 276
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 439
+          }
+        },
+        "breakout": {
+          "precision": 0.7300123001230012,
+          "recall": 1.0,
+          "f1": 0.8439388553146108
+        }
+      },
+      "train": {
+        "n": 914,
+        "accuracy": 0.4048140043763676,
+        "macro_recall": 0.27923654870442005,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.48956884561891517,
+            "recall": 0.7169042769857433,
+            "f1": 0.5818181818181818,
+            "support": 491
+          },
+          "BAJA": {
+            "precision": 0.09230769230769231,
+            "recall": 0.12080536912751678,
+            "f1": 0.10465116279069768,
+            "support": 149
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 274
+          }
+        },
+        "breakout": {
+          "precision": 0.700218818380744,
+          "recall": 1.0,
+          "f1": 0.8236808236808236
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.4747191011235955,
+        "macro_recall": 0.3268466441694788,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5850860420650096,
+            "recall": 0.7285714285714285,
+            "f1": 0.6489925768822905,
+            "support": 420
+          },
+          "BAJA": {
+            "precision": 0.1693121693121693,
+            "recall": 0.25196850393700787,
+            "f1": 0.20253164556962025,
+            "support": 127
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 165
+          }
+        },
+        "breakout": {
+          "precision": 0.7682584269662921,
+          "recall": 1.0,
+          "f1": 0.868943606036537
+        }
+      }
+    },
+    "trend_rsi": {
+      "calibration": {
+        "best_params": {
+          "fast": 10,
+          "slow": 60,
+          "rsi_window": 14,
+          "rsi_low": 45.0,
+          "rsi_high": 55.0
+        },
+        "score": 0.20588172043010752
+      },
+      "all": {
+        "n": 1685,
+        "accuracy": 0.3370919881305638,
+        "macro_recall": 0.27547263611260336,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4851116625310174,
+            "recall": 0.425,
+            "f1": 0.45307068366164543,
+            "support": 920
+          },
+          "BAJA": {
+            "precision": 0.06711409395973154,
+            "recall": 0.03194888178913738,
+            "f1": 0.04329004329004329,
+            "support": 313
+          },
+          "RANGO": {
+            "precision": 0.22876712328767124,
+            "recall": 0.3694690265486726,
+            "f1": 0.2825719120135364,
+            "support": 452
+          }
+        },
+        "breakout": {
+          "precision": 0.7015706806282722,
+          "recall": 0.5433901054339011,
+          "f1": 0.6124314442413162
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.30935251798561153,
+        "macro_recall": 0.2673357810997465,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4133949191685912,
+            "recall": 0.358,
+            "f1": 0.3837084673097535,
+            "support": 500
+          },
+          "BAJA": {
+            "precision": 0.13157894736842105,
+            "recall": 0.053763440860215055,
+            "f1": 0.07633587786259542,
+            "support": 186
+          },
+          "RANGO": {
+            "precision": 0.2413793103448276,
+            "recall": 0.3902439024390244,
+            "f1": 0.2982689747003995,
+            "support": 287
+          }
+        },
+        "breakout": {
+          "precision": 0.656188605108055,
+          "recall": 0.4868804664723032,
+          "f1": 0.5589958158995816
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.375,
+        "macro_recall": 0.2793650793650793,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5683646112600537,
+            "recall": 0.5047619047619047,
+            "f1": 0.5346784363177807,
+            "support": 420
+          },
+          "BAJA": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 127
+          },
+          "RANGO": {
+            "precision": 0.20676691729323307,
+            "recall": 0.3333333333333333,
+            "f1": 0.25522041763341063,
+            "support": 165
+          }
+        },
+        "breakout": {
+          "precision": 0.7533632286995515,
+          "recall": 0.6142595978062158,
+          "f1": 0.6767371601208458
+        }
+      }
+    },
+    "ml": {
+      "logreg": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.33848314606741575,
+          "macro_recall": 0.3482740793764416,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.6774193548387096,
+              "recall": 0.35,
+              "f1": 0.4615384615384615,
+              "support": 420
+            },
+            "BAJA": {
+              "precision": 0.21296296296296297,
+              "recall": 0.5433070866141733,
+              "f1": 0.3059866962305987,
+              "support": 127
+            },
+            "RANGO": {
+              "precision": 0.14619883040935672,
+              "recall": 0.15151515151515152,
+              "f1": 0.14880952380952378,
+              "support": 165
+            }
+          },
+          "breakout": {
+            "precision": 0.7412199630314233,
+            "recall": 0.7330895795246801,
+            "f1": 0.7371323529411766
+          }
+        }
+      },
+      "hgb": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.46629213483146065,
+          "macro_recall": 0.3607299087614048,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.6175115207373272,
+              "recall": 0.638095238095238,
+              "f1": 0.6276346604215456,
+              "support": 420
+            },
+            "BAJA": {
+              "precision": 0.2672413793103448,
+              "recall": 0.2440944881889764,
+              "f1": 0.2551440329218107,
+              "support": 127
+            },
+            "RANGO": {
+              "precision": 0.2037037037037037,
+              "recall": 0.2,
+              "f1": 0.20183486238532114,
+              "support": 165
+            }
+          },
+          "breakout": {
+            "precision": 0.76,
+            "recall": 0.7641681901279708,
+            "f1": 0.7620783956244304
+          }
+        }
+      }
+    }
+  },
+  {
+    "ticker": "TGSU2.BA",
+    "n": 1685,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "label_distribution": {
+      "SUBE": 0.5258160237388724,
+      "BAJA": 0.24094955489614242,
+      "RANGO": 0.23323442136498515
+    },
+    "split": {
+      "train": {
+        "start": "2019-01-01",
+        "end": "2022-12-31"
+      },
+      "test": {
+        "start": "2023-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    "baseline_always_range": {
+      "all": {
+        "n": 1685,
+        "accuracy": 0.23323442136498515,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 886
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 406
+          },
+          "RANGO": {
+            "precision": 0.23323442136498515,
+            "recall": 1.0,
+            "f1": 0.3782483156881617,
+            "support": 393
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.2517985611510791,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 486
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 242
+          },
+          "RANGO": {
+            "precision": 0.2517985611510791,
+            "recall": 1.0,
+            "f1": 0.40229885057471265,
+            "support": 245
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.20786516853932585,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 400
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 164
+          },
+          "RANGO": {
+            "precision": 0.20786516853932585,
+            "recall": 1.0,
+            "f1": 0.34418604651162793,
+            "support": 148
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      }
+    },
+    "baseline_momentum": {
+      "all": {
+        "n": 1626,
+        "accuracy": 0.36654366543665434,
+        "macro_recall": 0.257679180887372,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4775985663082437,
+            "recall": 0.6063708759954494,
+            "f1": 0.5343358395989976,
+            "support": 879
+          },
+          "BAJA": {
+            "precision": 0.12352941176470589,
+            "recall": 0.16666666666666666,
+            "f1": 0.1418918918918919,
+            "support": 378
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 369
+          }
+        },
+        "breakout": {
+          "precision": 0.7730627306273062,
+          "recall": 1.0,
+          "f1": 0.8720083246618107
+        }
+      },
+      "train": {
+        "n": 914,
+        "accuracy": 0.3424507658643326,
+        "macro_recall": 0.25573137182213723,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4606164383561644,
+            "recall": 0.5615866388308977,
+            "f1": 0.5061147695202257,
+            "support": 479
+          },
+          "BAJA": {
+            "precision": 0.13333333333333333,
+            "recall": 0.205607476635514,
+            "f1": 0.16176470588235295,
+            "support": 214
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 221
+          }
+        },
+        "breakout": {
+          "precision": 0.7582056892778993,
+          "recall": 1.0,
+          "f1": 0.8624766645924081
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.39747191011235955,
+        "macro_recall": 0.2586178861788618,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.49624060150375937,
+            "recall": 0.66,
+            "f1": 0.5665236051502146,
+            "support": 400
+          },
+          "BAJA": {
+            "precision": 0.10555555555555556,
+            "recall": 0.11585365853658537,
+            "f1": 0.11046511627906977,
+            "support": 164
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 148
+          }
+        },
+        "breakout": {
+          "precision": 0.7921348314606742,
+          "recall": 1.0,
+          "f1": 0.884012539184953
+        }
+      }
+    },
+    "trend_rsi": {
+      "calibration": {
+        "best_params": {
+          "fast": 10,
+          "slow": 60,
+          "rsi_window": 14,
+          "rsi_low": 45.0,
+          "rsi_high": 55.0
+        },
+        "score": 0.22543617998163454
+      },
+      "all": {
+        "n": 1685,
+        "accuracy": 0.32759643916913944,
+        "macro_recall": 0.301132037147277,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.48092643051771117,
+            "recall": 0.3984198645598194,
+            "f1": 0.43580246913580245,
+            "support": 886
+          },
+          "BAJA": {
+            "precision": 0.07623318385650224,
+            "recall": 0.04187192118226601,
+            "f1": 0.05405405405405405,
+            "support": 406
+          },
+          "RANGO": {
+            "precision": 0.25,
+            "recall": 0.4631043256997455,
+            "f1": 0.3247100802854594,
+            "support": 393
+          }
+        },
+        "breakout": {
+          "precision": 0.7795193312434692,
+          "recall": 0.5773993808049536,
+          "f1": 0.6634059582036461
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.3278520041109969,
+        "macro_recall": 0.30675337168843664,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.48214285714285715,
+            "recall": 0.3888888888888889,
+            "f1": 0.4305239179954442,
+            "support": 486
+          },
+          "BAJA": {
+            "precision": 0.10416666666666667,
+            "recall": 0.06198347107438017,
+            "f1": 0.07772020725388601,
+            "support": 242
+          },
+          "RANGO": {
+            "precision": 0.2631578947368421,
+            "recall": 0.46938775510204084,
+            "f1": 0.33724340175953077,
+            "support": 245
+          }
+        },
+        "breakout": {
+          "precision": 0.7574626865671642,
+          "recall": 0.5576923076923077,
+          "f1": 0.6424050632911393
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.32724719101123595,
+        "macro_recall": 0.29163260821797404,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.47953216374269003,
+            "recall": 0.41,
+            "f1": 0.44204851752021557,
+            "support": 400
+          },
+          "BAJA": {
+            "precision": 0.02531645569620253,
+            "recall": 0.012195121951219513,
+            "f1": 0.01646090534979424,
+            "support": 164
+          },
+          "RANGO": {
+            "precision": 0.23024054982817868,
+            "recall": 0.4527027027027027,
+            "f1": 0.3052391799544419,
+            "support": 148
+          }
+        },
+        "breakout": {
+          "precision": 0.8076009501187649,
+          "recall": 0.6028368794326241,
+          "f1": 0.6903553299492386
+        }
+      }
+    },
+    "ml": {
+      "logreg": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.46207865168539325,
+          "macro_recall": 0.4304559437486266,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.7030716723549488,
+              "recall": 0.515,
+              "f1": 0.5945165945165946,
+              "support": 400
+            },
+            "BAJA": {
+              "precision": 0.304029304029304,
+              "recall": 0.5060975609756098,
+              "f1": 0.3798627002288329,
+              "support": 164
+            },
+            "RANGO": {
+              "precision": 0.273972602739726,
+              "recall": 0.2702702702702703,
+              "f1": 0.272108843537415,
+              "support": 148
+            }
+          },
+          "breakout": {
+            "precision": 0.8091872791519434,
+            "recall": 0.8120567375886525,
+            "f1": 0.8106194690265486
+          }
+        }
+      },
+      "hgb": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.48735955056179775,
+          "macro_recall": 0.37794385849263895,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.5931477516059958,
+              "recall": 0.6925,
+              "f1": 0.6389850057670128,
+              "support": 400
+            },
+            "BAJA": {
+              "precision": 0.375,
+              "recall": 0.2926829268292683,
+              "f1": 0.32876712328767116,
+              "support": 164
+            },
+            "RANGO": {
+              "precision": 0.18803418803418803,
+              "recall": 0.14864864864864866,
+              "f1": 0.1660377358490566,
+              "support": 148
+            }
+          },
+          "breakout": {
+            "precision": 0.788235294117647,
+            "recall": 0.8315602836879432,
+            "f1": 0.809318377911993
+          }
+        }
+      }
+    }
+  },
+  {
+    "ticker": "TXAR.BA",
+    "n": 1685,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "label_distribution": {
+      "SUBE": 0.44985163204747775,
+      "BAJA": 0.258160237388724,
+      "RANGO": 0.29198813056379824
+    },
+    "split": {
+      "train": {
+        "start": "2019-01-01",
+        "end": "2022-12-31"
+      },
+      "test": {
+        "start": "2023-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    "baseline_always_range": {
+      "all": {
+        "n": 1685,
+        "accuracy": 0.29198813056379824,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 758
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 435
+          },
+          "RANGO": {
+            "precision": 0.29198813056379824,
+            "recall": 1.0,
+            "f1": 0.4519981626090951,
+            "support": 492
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.30832476875642345,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 462
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 211
+          },
+          "RANGO": {
+            "precision": 0.30832476875642345,
+            "recall": 1.0,
+            "f1": 0.4713275726630008,
+            "support": 300
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.2696629213483146,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 296
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 224
+          },
+          "RANGO": {
+            "precision": 0.2696629213483146,
+            "recall": 1.0,
+            "f1": 0.4247787610619469,
+            "support": 192
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      }
+    },
+    "baseline_momentum": {
+      "all": {
+        "n": 1626,
+        "accuracy": 0.37453874538745385,
+        "macro_recall": 0.32135163462952016,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4638971315529179,
+            "recall": 0.6253333333333333,
+            "f1": 0.5326519023282226,
+            "support": 750
+          },
+          "BAJA": {
+            "precision": 0.2263843648208469,
+            "recall": 0.3365617433414044,
+            "f1": 0.2706913339824732,
+            "support": 413
+          },
+          "RANGO": {
+            "precision": 1.0,
+            "recall": 0.0021598272138228943,
+            "f1": 0.004310344827586208,
+            "support": 463
+          }
+        },
+        "breakout": {
+          "precision": 0.7156923076923077,
+          "recall": 1.0,
+          "f1": 0.8342898134863701
+        }
+      },
+      "train": {
+        "n": 914,
+        "accuracy": 0.4048140043763676,
+        "macro_recall": 0.3370107269354632,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.499184339314845,
+            "recall": 0.6740088105726872,
+            "f1": 0.5735707591377693,
+            "support": 454
+          },
+          "BAJA": {
+            "precision": 0.21,
+            "recall": 0.3333333333333333,
+            "f1": 0.2576687116564417,
+            "support": 189
+          },
+          "RANGO": {
+            "precision": 1.0,
+            "recall": 0.0036900369003690036,
+            "f1": 0.007352941176470588,
+            "support": 271
+          }
+        },
+        "breakout": {
+          "precision": 0.7042716319824753,
+          "recall": 1.0,
+          "f1": 0.8264781491002571
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.3356741573033708,
+        "macro_recall": 0.29665379665379665,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.40954773869346733,
+            "recall": 0.5506756756756757,
+            "f1": 0.46974063400576366,
+            "support": 296
+          },
+          "BAJA": {
+            "precision": 0.24203821656050956,
+            "recall": 0.3392857142857143,
+            "f1": 0.28252788104089216,
+            "support": 224
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 192
+          }
+        },
+        "breakout": {
+          "precision": 0.7303370786516854,
+          "recall": 1.0,
+          "f1": 0.8441558441558442
+        }
+      }
+    },
+    "trend_rsi": {
+      "calibration": {
+        "best_params": {
+          "fast": 10,
+          "slow": 60,
+          "rsi_window": 14,
+          "rsi_low": 45.0,
+          "rsi_high": 55.0
+        },
+        "score": 0.28806343735253687
+      },
+      "all": {
+        "n": 1685,
+        "accuracy": 0.3364985163204748,
+        "macro_recall": 0.31651743148311295,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4568835098335855,
+            "recall": 0.39841688654353563,
+            "f1": 0.4256518675123327,
+            "support": 758
+          },
+          "BAJA": {
+            "precision": 0.15771812080536912,
+            "recall": 0.10804597701149425,
+            "f1": 0.1282401091405184,
+            "support": 435
+          },
+          "RANGO": {
+            "precision": 0.3002754820936639,
+            "recall": 0.44308943089430897,
+            "f1": 0.35796387520525447,
+            "support": 492
+          }
+        },
+        "breakout": {
+          "precision": 0.7142857142857143,
+          "recall": 0.5741827326068735,
+          "f1": 0.6366171003717472
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.40184994861253853,
+        "macro_recall": 0.3598200693461357,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5227817745803357,
+            "recall": 0.47186147186147187,
+            "f1": 0.4960182025028441,
+            "support": 462
+          },
+          "BAJA": {
+            "precision": 0.16666666666666666,
+            "recall": 0.10426540284360189,
+            "f1": 0.12827988338192417,
+            "support": 211
+          },
+          "RANGO": {
+            "precision": 0.3561320754716981,
+            "recall": 0.5033333333333333,
+            "f1": 0.4171270718232044,
+            "support": 300
+          }
+        },
+        "breakout": {
+          "precision": 0.7285974499089253,
+          "recall": 0.5943536404160475,
+          "f1": 0.6546644844517184
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.24719101123595505,
+        "macro_recall": 0.24811641999141998,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.3442622950819672,
+            "recall": 0.28378378378378377,
+            "f1": 0.3111111111111111,
+            "support": 296
+          },
+          "BAJA": {
+            "precision": 0.15060240963855423,
+            "recall": 0.11160714285714286,
+            "f1": 0.12820512820512822,
+            "support": 224
+          },
+          "RANGO": {
+            "precision": 0.22185430463576158,
+            "recall": 0.3489583333333333,
+            "f1": 0.27125506072874495,
+            "support": 192
+          }
+        },
+        "breakout": {
+          "precision": 0.6951219512195121,
+          "recall": 0.5480769230769231,
+          "f1": 0.6129032258064516
+        }
+      }
+    },
+    "ml": {
+      "logreg": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.37780898876404495,
+          "macro_recall": 0.36254558129558134,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.41778975741239893,
+              "recall": 0.5236486486486487,
+              "f1": 0.46476761619190404,
+              "support": 296
+            },
+            "BAJA": {
+              "precision": 0.3418803418803419,
+              "recall": 0.17857142857142858,
+              "f1": 0.23460410557184752,
+              "support": 224
+            },
+            "RANGO": {
+              "precision": 0.33035714285714285,
+              "recall": 0.3854166666666667,
+              "f1": 0.3557692307692308,
+              "support": 192
+            }
+          },
+          "breakout": {
+            "precision": 0.7581967213114754,
+            "recall": 0.7115384615384616,
+            "f1": 0.7341269841269842
+          }
+        }
+      },
+      "hgb": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.39747191011235955,
+          "macro_recall": 0.36445597383097383,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.4358407079646018,
+              "recall": 0.6655405405405406,
+              "f1": 0.5267379679144385,
+              "support": 296
+            },
+            "BAJA": {
+              "precision": 0.32142857142857145,
+              "recall": 0.12053571428571429,
+              "f1": 0.17532467532467533,
+              "support": 224
+            },
+            "RANGO": {
+              "precision": 0.3352272727272727,
+              "recall": 0.3072916666666667,
+              "f1": 0.32065217391304346,
+              "support": 192
+            }
+          },
+          "breakout": {
+            "precision": 0.7518656716417911,
+            "recall": 0.775,
+            "f1": 0.7632575757575758
+          }
+        }
+      }
+    }
+  },
+  {
+    "ticker": "ALUA.BA",
+    "n": 1685,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "label_distribution": {
+      "SUBE": 0.44154302670623147,
+      "BAJA": 0.24451038575667655,
+      "RANGO": 0.313946587537092
+    },
+    "split": {
+      "train": {
+        "start": "2019-01-01",
+        "end": "2022-12-31"
+      },
+      "test": {
+        "start": "2023-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    "baseline_always_range": {
+      "all": {
+        "n": 1685,
+        "accuracy": 0.313946587537092,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 744
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 412
+          },
+          "RANGO": {
+            "precision": 0.313946587537092,
+            "recall": 1.0,
+            "f1": 0.4778681120144535,
+            "support": 529
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.3329907502569373,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 432
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 217
+          },
+          "RANGO": {
+            "precision": 0.3329907502569373,
+            "recall": 1.0,
+            "f1": 0.49961449498843485,
+            "support": 324
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.28792134831460675,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 312
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 195
+          },
+          "RANGO": {
+            "precision": 0.28792134831460675,
+            "recall": 1.0,
+            "f1": 0.44711014176663033,
+            "support": 205
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      }
+    },
+    "baseline_momentum": {
+      "all": {
+        "n": 1626,
+        "accuracy": 0.36039360393603936,
+        "macro_recall": 0.3153413744845566,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.44179389312977096,
+            "recall": 0.6273712737127372,
+            "f1": 0.5184770436730123,
+            "support": 738
+          },
+          "BAJA": {
+            "precision": 0.21280276816608998,
+            "recall": 0.31865284974093266,
+            "f1": 0.2551867219917012,
+            "support": 386
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 502
+          }
+        },
+        "breakout": {
+          "precision": 0.6912669126691267,
+          "recall": 1.0,
+          "f1": 0.8174545454545454
+        }
+      },
+      "train": {
+        "n": 914,
+        "accuracy": 0.3730853391684901,
+        "macro_recall": 0.3284377586051504,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4482200647249191,
+            "recall": 0.6502347417840375,
+            "f1": 0.5306513409961686,
+            "support": 426
+          },
+          "BAJA": {
+            "precision": 0.21621621621621623,
+            "recall": 0.33507853403141363,
+            "f1": 0.26283367556468173,
+            "support": 191
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 297
+          }
+        },
+        "breakout": {
+          "precision": 0.675054704595186,
+          "recall": 1.0,
+          "f1": 0.806009144350098
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.3441011235955056,
+        "macro_recall": 0.29957264957264956,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4325581395348837,
+            "recall": 0.5961538461538461,
+            "f1": 0.5013477088948787,
+            "support": 312
+          },
+          "BAJA": {
+            "precision": 0.20921985815602837,
+            "recall": 0.30256410256410254,
+            "f1": 0.24737945492662472,
+            "support": 195
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 205
+          }
+        },
+        "breakout": {
+          "precision": 0.7120786516853933,
+          "recall": 1.0,
+          "f1": 0.8318293683347007
+        }
+      }
+    },
+    "trend_rsi": {
+      "calibration": {
+        "best_params": {
+          "fast": 10,
+          "slow": 60,
+          "rsi_window": 14,
+          "rsi_low": 45.0,
+          "rsi_high": 55.0
+        },
+        "score": 0.2878317545656255
+      },
+      "all": {
+        "n": 1685,
+        "accuracy": 0.34777448071216616,
+        "macro_recall": 0.3239467103823325,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4551083591331269,
+            "recall": 0.3951612903225806,
+            "f1": 0.42302158273381296,
+            "support": 744
+          },
+          "BAJA": {
+            "precision": 0.1602787456445993,
+            "recall": 0.11165048543689321,
+            "f1": 0.13161659513590845,
+            "support": 412
+          },
+          "RANGO": {
+            "precision": 0.3271276595744681,
+            "recall": 0.46502835538752363,
+            "f1": 0.38407494145199067,
+            "support": 529
+          }
+        },
+        "breakout": {
+          "precision": 0.6966773847802786,
+          "recall": 0.5622837370242214,
+          "f1": 0.6223073240785064
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.37821171634121276,
+        "macro_recall": 0.3492952437844911,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.46055979643765904,
+            "recall": 0.41898148148148145,
+            "f1": 0.4387878787878788,
+            "support": 432
+          },
+          "BAJA": {
+            "precision": 0.2446043165467626,
+            "recall": 0.15668202764976957,
+            "f1": 0.19101123595505617,
+            "support": 217
+          },
+          "RANGO": {
+            "precision": 0.3469387755102041,
+            "recall": 0.4722222222222222,
+            "f1": 0.39999999999999997,
+            "support": 324
+          }
+        },
+        "breakout": {
+          "precision": 0.6785714285714286,
+          "recall": 0.5562403697996918,
+          "f1": 0.611346316680779
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.3061797752808989,
+        "macro_recall": 0.2924588284344382,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.44664031620553357,
+            "recall": 0.36217948717948717,
+            "f1": 0.39999999999999997,
+            "support": 312
+          },
+          "BAJA": {
+            "precision": 0.08108108108108109,
+            "recall": 0.06153846153846154,
+            "f1": 0.06997084548104957,
+            "support": 195
+          },
+          "RANGO": {
+            "precision": 0.2990353697749196,
+            "recall": 0.45365853658536587,
+            "f1": 0.36046511627906974,
+            "support": 205
+          }
+        },
+        "breakout": {
+          "precision": 0.7206982543640897,
+          "recall": 0.5700197238658777,
+          "f1": 0.6365638766519823
+        }
+      }
+    },
+    "ml": {
+      "logreg": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.35814606741573035,
+          "macro_recall": 0.33958724202626644,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.42105263157894735,
+              "recall": 0.46153846153846156,
+              "f1": 0.44036697247706424,
+              "support": 312
+            },
+            "BAJA": {
+              "precision": 0.28,
+              "recall": 0.3230769230769231,
+              "f1": 0.3000000000000001,
+              "support": 195
+            },
+            "RANGO": {
+              "precision": 0.3310344827586207,
+              "recall": 0.23414634146341465,
+              "f1": 0.2742857142857143,
+              "support": 205
+            }
+          },
+          "breakout": {
+            "precision": 0.7231040564373897,
+            "recall": 0.8086785009861933,
+            "f1": 0.7635009310986965
+          }
+        }
+      },
+      "hgb": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.35674157303370785,
+          "macro_recall": 0.3374921826141339,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.44654088050314467,
+              "recall": 0.4551282051282051,
+              "f1": 0.4507936507936508,
+              "support": 312
+            },
+            "BAJA": {
+              "precision": 0.22564102564102564,
+              "recall": 0.22564102564102564,
+              "f1": 0.22564102564102567,
+              "support": 195
+            },
+            "RANGO": {
+              "precision": 0.3417085427135678,
+              "recall": 0.33170731707317075,
+              "f1": 0.33663366336633666,
+              "support": 205
+            }
+          },
+          "breakout": {
+            "precision": 0.732943469785575,
+            "recall": 0.7416173570019724,
+            "f1": 0.7372549019607842
+          }
+        }
+      }
+    }
+  },
+  {
+    "ticker": "CEPU.BA",
+    "n": 1685,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "label_distribution": {
+      "SUBE": 0.5020771513353116,
+      "BAJA": 0.24688427299703264,
+      "RANGO": 0.2510385756676558
+    },
+    "split": {
+      "train": {
+        "start": "2019-01-01",
+        "end": "2022-12-31"
+      },
+      "test": {
+        "start": "2023-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    "baseline_always_range": {
+      "all": {
+        "n": 1685,
+        "accuracy": 0.2510385756676558,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 846
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 416
+          },
+          "RANGO": {
+            "precision": 0.2510385756676558,
+            "recall": 1.0,
+            "f1": 0.40132827324478176,
+            "support": 423
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.25590955806783144,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 468
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 256
+          },
+          "RANGO": {
+            "precision": 0.25590955806783144,
+            "recall": 1.0,
+            "f1": 0.4075286415711948,
+            "support": 249
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.2443820224719101,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 378
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 160
+          },
+          "RANGO": {
+            "precision": 0.2443820224719101,
+            "recall": 1.0,
+            "f1": 0.39277652370203164,
+            "support": 174
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      }
+    },
+    "baseline_momentum": {
+      "all": {
+        "n": 1626,
+        "accuracy": 0.3923739237392374,
+        "macro_recall": 0.30063754998648057,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4940421631530706,
+            "recall": 0.652542372881356,
+            "f1": 0.5623369848721963,
+            "support": 826
+          },
+          "BAJA": {
+            "precision": 0.18504672897196262,
+            "recall": 0.24937027707808565,
+            "f1": 0.21244635193133043,
+            "support": 397
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 403
+          }
+        },
+        "breakout": {
+          "precision": 0.7521525215252153,
+          "recall": 1.0,
+          "f1": 0.8585468585468586
+        }
+      },
+      "train": {
+        "n": 914,
+        "accuracy": 0.38074398249452956,
+        "macro_recall": 0.30529812135824796,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4868651488616462,
+            "recall": 0.6205357142857143,
+            "f1": 0.5456329735034348,
+            "support": 448
+          },
+          "BAJA": {
+            "precision": 0.20408163265306123,
+            "recall": 0.29535864978902954,
+            "f1": 0.2413793103448276,
+            "support": 237
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 229
+          }
+        },
+        "breakout": {
+          "precision": 0.74945295404814,
+          "recall": 1.0,
+          "f1": 0.8567854909318324
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.40730337078651685,
+        "macro_recall": 0.29057539682539685,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5019230769230769,
+            "recall": 0.6904761904761905,
+            "f1": 0.5812917594654788,
+            "support": 378
+          },
+          "BAJA": {
+            "precision": 0.15104166666666666,
+            "recall": 0.18125,
+            "f1": 0.16477272727272727,
+            "support": 160
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 174
+          }
+        },
+        "breakout": {
+          "precision": 0.7556179775280899,
+          "recall": 1.0,
+          "f1": 0.8608
+        }
+      }
+    },
+    "trend_rsi": {
+      "calibration": {
+        "best_params": {
+          "fast": 10,
+          "slow": 60,
+          "rsi_window": 14,
+          "rsi_low": 45.0,
+          "rsi_high": 55.0
+        },
+        "score": 0.2574619391025641
+      },
+      "all": {
+        "n": 1685,
+        "accuracy": 0.3560830860534125,
+        "macro_recall": 0.34228382433169663,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4977578475336323,
+            "recall": 0.39361702127659576,
+            "f1": 0.4396039603960396,
+            "support": 846
+          },
+          "BAJA": {
+            "precision": 0.19029850746268656,
+            "recall": 0.12259615384615384,
+            "f1": 0.14912280701754385,
+            "support": 416
+          },
+          "RANGO": {
+            "precision": 0.2887700534759358,
+            "recall": 0.5106382978723404,
+            "f1": 0.36891545687446625,
+            "support": 423
+          }
+        },
+        "breakout": {
+          "precision": 0.7790821771611526,
+          "recall": 0.5784469096671949,
+          "f1": 0.6639381537062301
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.355601233299075,
+        "macro_recall": 0.3510254962156318,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5160349854227405,
+            "recall": 0.3782051282051282,
+            "f1": 0.436498150431566,
+            "support": 468
+          },
+          "BAJA": {
+            "precision": 0.2046783625730994,
+            "recall": 0.13671875,
+            "f1": 0.16393442622950818,
+            "support": 256
+          },
+          "RANGO": {
+            "precision": 0.29193899782135074,
+            "recall": 0.5381526104417671,
+            "f1": 0.3785310734463277,
+            "support": 249
+          }
+        },
+        "breakout": {
+          "precision": 0.7762645914396887,
+          "recall": 0.5511049723756906,
+          "f1": 0.6445880452342487
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.35674157303370785,
+        "macro_recall": 0.32798759350483486,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4785276073619632,
+            "recall": 0.4126984126984127,
+            "f1": 0.4431818181818182,
+            "support": 378
+          },
+          "BAJA": {
+            "precision": 0.16494845360824742,
+            "recall": 0.1,
+            "f1": 0.1245136186770428,
+            "support": 160
+          },
+          "RANGO": {
+            "precision": 0.2837370242214533,
+            "recall": 0.47126436781609193,
+            "f1": 0.3542116630669547,
+            "support": 174
+          }
+        },
+        "breakout": {
+          "precision": 0.7825059101654847,
+          "recall": 0.6152416356877324,
+          "f1": 0.6888657648283039
+        }
+      }
+    },
+    "ml": {
+      "logreg": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.351123595505618,
+          "macro_recall": 0.3727710880009731,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.6216216216216216,
+              "recall": 0.30423280423280424,
+              "f1": 0.40852575488454707,
+              "support": 378
+            },
+            "BAJA": {
+              "precision": 0.25249169435215946,
+              "recall": 0.475,
+              "f1": 0.32971800433839477,
+              "support": 160
+            },
+            "RANGO": {
+              "precision": 0.2610619469026549,
+              "recall": 0.3390804597701149,
+              "f1": 0.295,
+              "support": 174
+            }
+          },
+          "breakout": {
+            "precision": 0.7633744855967078,
+            "recall": 0.6895910780669146,
+            "f1": 0.724609375
+          }
+        }
+      },
+      "hgb": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.4550561797752809,
+          "macro_recall": 0.38817810010338744,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.5614457831325301,
+              "recall": 0.6164021164021164,
+              "f1": 0.587641866330391,
+              "support": 378
+            },
+            "BAJA": {
+              "precision": 0.29239766081871343,
+              "recall": 0.3125,
+              "f1": 0.3021148036253776,
+              "support": 160
+            },
+            "RANGO": {
+              "precision": 0.3253968253968254,
+              "recall": 0.23563218390804597,
+              "f1": 0.2733333333333334,
+              "support": 174
+            }
+          },
+          "breakout": {
+            "precision": 0.773037542662116,
+            "recall": 0.8420074349442379,
+            "f1": 0.8060498220640571
+          }
+        }
+      }
+    }
+  },
+  {
+    "ticker": "BYMA.BA",
+    "n": 1685,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "label_distribution": {
+      "SUBE": 0.4433234421364985,
+      "BAJA": 0.1910979228486647,
+      "RANGO": 0.3655786350148368
+    },
+    "split": {
+      "train": {
+        "start": "2019-01-01",
+        "end": "2022-12-31"
+      },
+      "test": {
+        "start": "2023-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    "baseline_always_range": {
+      "all": {
+        "n": 1685,
+        "accuracy": 0.3655786350148368,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 747
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 322
+          },
+          "RANGO": {
+            "precision": 0.3655786350148368,
+            "recall": 1.0,
+            "f1": 0.53541938287701,
+            "support": 616
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.408016443987667,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 402
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 174
+          },
+          "RANGO": {
+            "precision": 0.408016443987667,
+            "recall": 1.0,
+            "f1": 0.5795620437956205,
+            "support": 397
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.30758426966292135,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 345
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 148
+          },
+          "RANGO": {
+            "precision": 0.30758426966292135,
+            "recall": 1.0,
+            "f1": 0.47046186895810954,
+            "support": 219
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      }
+    },
+    "baseline_momentum": {
+      "all": {
+        "n": 1626,
+        "accuracy": 0.3800738007380074,
+        "macro_recall": 0.3495529679607276,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.44655172413793104,
+            "recall": 0.6953020134228188,
+            "f1": 0.5438320209973754,
+            "support": 745
+          },
+          "BAJA": {
+            "precision": 0.2145922746781116,
+            "recall": 0.35335689045936397,
+            "f1": 0.267022696929239,
+            "support": 283
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 598
+          }
+        },
+        "breakout": {
+          "precision": 0.6322263222632226,
+          "recall": 1.0,
+          "f1": 0.7746797287113791
+        }
+      },
+      "train": {
+        "n": 914,
+        "accuracy": 0.3358862144420131,
+        "macro_recall": 0.31962962962962965,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.39586410635155095,
+            "recall": 0.67,
+            "f1": 0.4976787372330547,
+            "support": 400
+          },
+          "BAJA": {
+            "precision": 0.16455696202531644,
+            "recall": 0.28888888888888886,
+            "f1": 0.2096774193548387,
+            "support": 135
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 379
+          }
+        },
+        "breakout": {
+          "precision": 0.5853391684901532,
+          "recall": 1.0,
+          "f1": 0.738440303657695
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.43679775280898875,
+        "macro_recall": 0.37893328110719415,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5175983436853002,
+            "recall": 0.7246376811594203,
+            "f1": 0.6038647342995169,
+            "support": 345
+          },
+          "BAJA": {
+            "precision": 0.2663755458515284,
+            "recall": 0.41216216216216217,
+            "f1": 0.32360742705570295,
+            "support": 148
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 219
+          }
+        },
+        "breakout": {
+          "precision": 0.6924157303370787,
+          "recall": 1.0,
+          "f1": 0.8182572614107884
+        }
+      }
+    },
+    "trend_rsi": {
+      "calibration": {
+        "best_params": {
+          "fast": 10,
+          "slow": 60,
+          "rsi_window": 14,
+          "rsi_low": 45.0,
+          "rsi_high": 55.0
+        },
+        "score": 0.2530022302281695
+      },
+      "all": {
+        "n": 1685,
+        "accuracy": 0.36439169139465877,
+        "macro_recall": 0.3116542964630969,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4453125,
+            "recall": 0.4578313253012048,
+            "f1": 0.4514851485148515,
+            "support": 747
+          },
+          "BAJA": {
+            "precision": 0.10762331838565023,
+            "recall": 0.07453416149068323,
+            "f1": 0.08807339449541285,
+            "support": 322
+          },
+          "RANGO": {
+            "precision": 0.3573487031700288,
+            "recall": 0.4025974025974026,
+            "f1": 0.3786259541984733,
+            "support": 616
+          }
+        },
+        "breakout": {
+          "precision": 0.6286579212916246,
+          "recall": 0.5827876520112254,
+          "f1": 0.6048543689320388
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.3494347379239466,
+        "macro_recall": 0.2954523684308703,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4009009009009009,
+            "recall": 0.4427860696517413,
+            "f1": 0.42080378250591016,
+            "support": 402
+          },
+          "BAJA": {
+            "precision": 0.08943089430894309,
+            "recall": 0.06321839080459771,
+            "f1": 0.07407407407407407,
+            "support": 174
+          },
+          "RANGO": {
+            "precision": 0.37192118226600984,
+            "recall": 0.380352644836272,
+            "f1": 0.37608966376089664,
+            "support": 397
+          }
+        },
+        "breakout": {
+          "precision": 0.5661375661375662,
+          "recall": 0.5572916666666666,
+          "f1": 0.5616797900262467
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.3848314606741573,
+        "macro_recall": 0.33537417703588046,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5061728395061729,
+            "recall": 0.4753623188405797,
+            "f1": 0.49028400597907323,
+            "support": 345
+          },
+          "BAJA": {
+            "precision": 0.13,
+            "recall": 0.08783783783783784,
+            "f1": 0.10483870967741937,
+            "support": 148
+          },
+          "RANGO": {
+            "precision": 0.3368055555555556,
+            "recall": 0.4429223744292237,
+            "f1": 0.3826429980276135,
+            "support": 219
+          }
+        },
+        "breakout": {
+          "precision": 0.7122641509433962,
+          "recall": 0.6125760649087221,
+          "f1": 0.658669574700109
+        }
+      }
+    },
+    "ml": {
+      "logreg": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.27668539325842695,
+          "macro_recall": 0.2930400620990257,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.40948275862068967,
+              "recall": 0.2753623188405797,
+              "f1": 0.32928942807625655,
+              "support": 345
+            },
+            "BAJA": {
+              "precision": 0.1891891891891892,
+              "recall": 0.42567567567567566,
+              "f1": 0.2619542619542619,
+              "support": 148
+            },
+            "RANGO": {
+              "precision": 0.2653061224489796,
+              "recall": 0.1780821917808219,
+              "f1": 0.21311475409836064,
+              "support": 219
+            }
+          },
+          "breakout": {
+            "precision": 0.6814159292035398,
+            "recall": 0.7809330628803245,
+            "f1": 0.7277882797731567
+          }
+        }
+      },
+      "hgb": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.4747191011235955,
+          "macro_recall": 0.4422223295362068,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.5920245398773006,
+              "recall": 0.5594202898550724,
+              "f1": 0.5752608047690014,
+              "support": 345
+            },
+            "BAJA": {
+              "precision": 0.32653061224489793,
+              "recall": 0.32432432432432434,
+              "f1": 0.32542372881355935,
+              "support": 148
+            },
+            "RANGO": {
+              "precision": 0.40585774058577406,
+              "recall": 0.4429223744292237,
+              "f1": 0.4235807860262008,
+              "support": 219
+            }
+          },
+          "breakout": {
+            "precision": 0.7420718816067653,
+            "recall": 0.7119675456389453,
+            "f1": 0.7267080745341614
+          }
+        }
+      }
+    }
+  },
+  {
+    "ticker": "SUPV.BA",
+    "n": 1685,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "label_distribution": {
+      "SUBE": 0.4593471810089021,
+      "BAJA": 0.286053412462908,
+      "RANGO": 0.2545994065281899
+    },
+    "split": {
+      "train": {
+        "start": "2019-01-01",
+        "end": "2022-12-31"
+      },
+      "test": {
+        "start": "2023-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    "baseline_always_range": {
+      "all": {
+        "n": 1685,
+        "accuracy": 0.2545994065281899,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 774
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 482
+          },
+          "RANGO": {
+            "precision": 0.2545994065281899,
+            "recall": 1.0,
+            "f1": 0.4058656575212866,
+            "support": 429
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.30935251798561153,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 386
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 286
+          },
+          "RANGO": {
+            "precision": 0.30935251798561153,
+            "recall": 1.0,
+            "f1": 0.4725274725274725,
+            "support": 301
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.1797752808988764,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 388
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 196
+          },
+          "RANGO": {
+            "precision": 0.1797752808988764,
+            "recall": 1.0,
+            "f1": 0.30476190476190473,
+            "support": 128
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      }
+    },
+    "baseline_momentum": {
+      "all": {
+        "n": 1626,
+        "accuracy": 0.36039360393603936,
+        "macro_recall": 0.30074527930058403,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4468718967229394,
+            "recall": 0.5952380952380952,
+            "f1": 0.5104934770277935,
+            "support": 756
+          },
+          "BAJA": {
+            "precision": 0.2197092084006462,
+            "recall": 0.30699774266365687,
+            "f1": 0.25612052730696794,
+            "support": 443
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 427
+          }
+        },
+        "breakout": {
+          "precision": 0.7373923739237392,
+          "recall": 1.0,
+          "f1": 0.8488495575221239
+        }
+      },
+      "train": {
+        "n": 914,
+        "accuracy": 0.27680525164113784,
+        "macro_recall": 0.26377765064836,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.33849129593810445,
+            "recall": 0.47554347826086957,
+            "f1": 0.3954802259887006,
+            "support": 368
+          },
+          "BAJA": {
+            "precision": 0.1964735516372796,
+            "recall": 0.3157894736842105,
+            "f1": 0.24223602484472045,
+            "support": 247
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 299
+          }
+        },
+        "breakout": {
+          "precision": 0.6728665207877462,
+          "recall": 1.0,
+          "f1": 0.8044473512099412
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.46769662921348315,
+        "macro_recall": 0.33489375131495897,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5612244897959183,
+            "recall": 0.7087628865979382,
+            "f1": 0.6264236902050114,
+            "support": 388
+          },
+          "BAJA": {
+            "precision": 0.26126126126126126,
+            "recall": 0.29591836734693877,
+            "f1": 0.27751196172248804,
+            "support": 196
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 128
+          }
+        },
+        "breakout": {
+          "precision": 0.8202247191011236,
+          "recall": 1.0,
+          "f1": 0.9012345679012346
+        }
+      }
+    },
+    "trend_rsi": {
+      "calibration": {
+        "best_params": {
+          "fast": 10,
+          "slow": 60,
+          "rsi_window": 14,
+          "rsi_low": 45.0,
+          "rsi_high": 55.0
+        },
+        "score": 0.17420921047864052
+      },
+      "all": {
+        "n": 1685,
+        "accuracy": 0.3056379821958457,
+        "macro_recall": 0.2986572649797585,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4596375617792422,
+            "recall": 0.36046511627906974,
+            "f1": 0.40405503258508324,
+            "support": 774
+          },
+          "BAJA": {
+            "precision": 0.18627450980392157,
+            "recall": 0.11825726141078838,
+            "f1": 0.1446700507614213,
+            "support": 482
+          },
+          "RANGO": {
+            "precision": 0.23186528497409326,
+            "recall": 0.4172494172494173,
+            "f1": 0.2980849292256453,
+            "support": 429
+          }
+        },
+        "breakout": {
+          "precision": 0.7261774370208105,
+          "recall": 0.5278662420382165,
+          "f1": 0.61134163208852
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.2672147995889003,
+        "macro_recall": 0.266748554494066,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.34558823529411764,
+            "recall": 0.24352331606217617,
+            "f1": 0.2857142857142857,
+            "support": 386
+          },
+          "BAJA": {
+            "precision": 0.15384615384615385,
+            "recall": 0.1048951048951049,
+            "f1": 0.12474012474012475,
+            "support": 286
+          },
+          "RANGO": {
+            "precision": 0.26877470355731226,
+            "recall": 0.45182724252491696,
+            "f1": 0.33705080545229243,
+            "support": 301
+          }
+        },
+        "breakout": {
+          "precision": 0.6466809421841542,
+          "recall": 0.4494047619047619,
+          "f1": 0.530289727831431
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.35814606741573035,
+        "macro_recall": 0.3168322419173855,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5522388059701493,
+            "recall": 0.47680412371134023,
+            "f1": 0.5117565698478562,
+            "support": 388
+          },
+          "BAJA": {
+            "precision": 0.24324324324324326,
+            "recall": 0.1377551020408163,
+            "f1": 0.1758957654723127,
+            "support": 196
+          },
+          "RANGO": {
+            "precision": 0.16165413533834586,
+            "recall": 0.3359375,
+            "f1": 0.21827411167512692,
+            "support": 128
+          }
+        },
+        "breakout": {
+          "precision": 0.8094170403587444,
+          "recall": 0.6181506849315068,
+          "f1": 0.7009708737864078
+        }
+      }
+    },
+    "ml": {
+      "logreg": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.34269662921348315,
+          "macro_recall": 0.32584628567922014,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.5374449339207048,
+              "recall": 0.31443298969072164,
+              "f1": 0.3967479674796748,
+              "support": 388
+            },
+            "BAJA": {
+              "precision": 0.272264631043257,
+              "recall": 0.5459183673469388,
+              "f1": 0.36332767402376903,
+              "support": 196
+            },
+            "RANGO": {
+              "precision": 0.16304347826086957,
+              "recall": 0.1171875,
+              "f1": 0.13636363636363635,
+              "support": 128
+            }
+          },
+          "breakout": {
+            "precision": 0.817741935483871,
+            "recall": 0.8681506849315068,
+            "f1": 0.8421926910299004
+          }
+        }
+      },
+      "hgb": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.3693820224719101,
+          "macro_recall": 0.31242986885475843,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.6262626262626263,
+              "recall": 0.4793814432989691,
+              "f1": 0.5430656934306569,
+              "support": 388
+            },
+            "BAJA": {
+              "precision": 0.23660714285714285,
+              "recall": 0.27040816326530615,
+              "f1": 0.25238095238095243,
+              "support": 196
+            },
+            "RANGO": {
+              "precision": 0.1256544502617801,
+              "recall": 0.1875,
+              "f1": 0.15047021943573666,
+              "support": 128
+            }
+          },
+          "breakout": {
+            "precision": 0.800383877159309,
+            "recall": 0.714041095890411,
+            "f1": 0.7547511312217194
+          }
+        }
+      }
+    }
+  },
+  {
+    "ticker": "BMA.BA",
+    "n": 1685,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "label_distribution": {
+      "SUBE": 0.4664688427299703,
+      "BAJA": 0.2629080118694362,
+      "RANGO": 0.27062314540059346
+    },
+    "split": {
+      "train": {
+        "start": "2019-01-01",
+        "end": "2022-12-31"
+      },
+      "test": {
+        "start": "2023-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    "baseline_always_range": {
+      "all": {
+        "n": 1685,
+        "accuracy": 0.27062314540059346,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 786
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 443
+          },
+          "RANGO": {
+            "precision": 0.27062314540059346,
+            "recall": 1.0,
+            "f1": 0.42596917328351236,
+            "support": 456
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.28263103802672146,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 415
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 283
+          },
+          "RANGO": {
+            "precision": 0.28263103802672146,
+            "recall": 1.0,
+            "f1": 0.4407051282051282,
+            "support": 275
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.2542134831460674,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 371
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 160
+          },
+          "RANGO": {
+            "precision": 0.2542134831460674,
+            "recall": 1.0,
+            "f1": 0.40537513997760355,
+            "support": 181
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      }
+    },
+    "baseline_momentum": {
+      "all": {
+        "n": 1626,
+        "accuracy": 0.3234932349323493,
+        "macro_recall": 0.2607705089858629,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4246575342465753,
+            "recall": 0.5658409387222947,
+            "f1": 0.4851872554499721,
+            "support": 767
+          },
+          "BAJA": {
+            "precision": 0.152317880794702,
+            "recall": 0.2164705882352941,
+            "f1": 0.17881438289601556,
+            "support": 425
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 434
+          }
+        },
+        "breakout": {
+          "precision": 0.7330873308733087,
+          "recall": 1.0,
+          "f1": 0.8459900638750887
+        }
+      },
+      "train": {
+        "n": 914,
+        "accuracy": 0.26695842450765866,
+        "macro_recall": 0.22952163140842385,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.35428571428571426,
+            "recall": 0.4696969696969697,
+            "f1": 0.4039087947882736,
+            "support": 396
+          },
+          "BAJA": {
+            "precision": 0.14910025706940874,
+            "recall": 0.2188679245283019,
+            "f1": 0.17737003058103976,
+            "support": 265
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 253
+          }
+        },
+        "breakout": {
+          "precision": 0.7231947483588621,
+          "recall": 1.0,
+          "f1": 0.8393650793650793
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.3960674157303371,
+        "macro_recall": 0.2936545372866128,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.49899396378269617,
+            "recall": 0.6684636118598383,
+            "f1": 0.5714285714285714,
+            "support": 371
+          },
+          "BAJA": {
+            "precision": 0.15813953488372093,
+            "recall": 0.2125,
+            "f1": 0.18133333333333335,
+            "support": 160
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 181
+          }
+        },
+        "breakout": {
+          "precision": 0.7457865168539326,
+          "recall": 1.0,
+          "f1": 0.8543845534995977
+        }
+      }
+    },
+    "trend_rsi": {
+      "calibration": {
+        "best_params": {
+          "fast": 10,
+          "slow": 60,
+          "rsi_window": 14,
+          "rsi_low": 45.0,
+          "rsi_high": 55.0
+        },
+        "score": 0.15927029673464174
+      },
+      "all": {
+        "n": 1685,
+        "accuracy": 0.3062314540059347,
+        "macro_recall": 0.2928598902640895,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4448,
+            "recall": 0.35368956743002544,
+            "f1": 0.3940467753366407,
+            "support": 786
+          },
+          "BAJA": {
+            "precision": 0.15436241610738255,
+            "recall": 0.1038374717832957,
+            "f1": 0.12415654520917678,
+            "support": 443
+          },
+          "RANGO": {
+            "precision": 0.25196850393700787,
+            "recall": 0.42105263157894735,
+            "f1": 0.31527093596059114,
+            "support": 456
+          }
+        },
+        "breakout": {
+          "precision": 0.71397616468039,
+          "recall": 0.5362082994304312,
+          "f1": 0.612453531598513
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.2682425488180884,
+        "macro_recall": 0.2758771675200642,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.34275618374558303,
+            "recall": 0.23373493975903614,
+            "f1": 0.27793696275071633,
+            "support": 415
+          },
+          "BAJA": {
+            "precision": 0.1276595744680851,
+            "recall": 0.08480565371024736,
+            "f1": 0.1019108280254777,
+            "support": 283
+          },
+          "RANGO": {
+            "precision": 0.2788844621513944,
+            "recall": 0.509090909090909,
+            "f1": 0.36036036036036034,
+            "support": 275
+          }
+        },
+        "breakout": {
+          "precision": 0.7133757961783439,
+          "recall": 0.4813753581661891,
+          "f1": 0.5748502994011976
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.35814606741573035,
+        "macro_recall": 0.3042211458752166,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5292397660818714,
+            "recall": 0.48787061994609165,
+            "f1": 0.5077138849929874,
+            "support": 371
+          },
+          "BAJA": {
+            "precision": 0.2,
+            "recall": 0.1375,
+            "f1": 0.16296296296296298,
+            "support": 160
+          },
+          "RANGO": {
+            "precision": 0.2,
+            "recall": 0.287292817679558,
+            "f1": 0.23582766439909297,
+            "support": 181
+          }
+        },
+        "breakout": {
+          "precision": 0.7146017699115044,
+          "recall": 0.608286252354049,
+          "f1": 0.6571719226856563
+        }
+      }
+    },
+    "ml": {
+      "logreg": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.324438202247191,
+          "macro_recall": 0.33307129950906667,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.5545454545454546,
+              "recall": 0.3288409703504043,
+              "f1": 0.4128595600676819,
+              "support": 371
+            },
+            "BAJA": {
+              "precision": 0.22488038277511962,
+              "recall": 0.5875,
+              "f1": 0.3252595155709342,
+              "support": 160
+            },
+            "RANGO": {
+              "precision": 0.20270270270270271,
+              "recall": 0.08287292817679558,
+              "f1": 0.11764705882352941,
+              "support": 181
+            }
+          },
+          "breakout": {
+            "precision": 0.7398119122257053,
+            "recall": 0.8888888888888888,
+            "f1": 0.8075278015397777
+          }
+        }
+      },
+      "hgb": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.34269662921348315,
+          "macro_recall": 0.3355189547934258,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.5018867924528302,
+              "recall": 0.3584905660377358,
+              "f1": 0.4182389937106918,
+              "support": 371
+            },
+            "BAJA": {
+              "precision": 0.20600858369098712,
+              "recall": 0.3,
+              "f1": 0.24427480916030533,
+              "support": 160
+            },
+            "RANGO": {
+              "precision": 0.29439252336448596,
+              "recall": 0.34806629834254144,
+              "f1": 0.3189873417721519,
+              "support": 181
+            }
+          },
+          "breakout": {
+            "precision": 0.7630522088353414,
+            "recall": 0.7156308851224106,
+            "f1": 0.7385811467444121
+          }
+        }
+      }
+    }
+  },
+  {
+    "ticker": "EDN.BA",
+    "n": 1685,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "label_distribution": {
+      "SUBE": 0.4664688427299703,
+      "BAJA": 0.29020771513353116,
+      "RANGO": 0.2433234421364985
+    },
+    "split": {
+      "train": {
+        "start": "2019-01-01",
+        "end": "2022-12-31"
+      },
+      "test": {
+        "start": "2023-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    "baseline_always_range": {
+      "all": {
+        "n": 1685,
+        "accuracy": 0.2433234421364985,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 786
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 489
+          },
+          "RANGO": {
+            "precision": 0.2433234421364985,
+            "recall": 1.0,
+            "f1": 0.3914081145584726,
+            "support": 410
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.27646454265159304,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 415
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 289
+          },
+          "RANGO": {
+            "precision": 0.27646454265159304,
+            "recall": 1.0,
+            "f1": 0.43317230273752017,
+            "support": 269
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.19803370786516855,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 371
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 200
+          },
+          "RANGO": {
+            "precision": 0.19803370786516855,
+            "recall": 1.0,
+            "f1": 0.3305978898007034,
+            "support": 141
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      }
+    },
+    "baseline_momentum": {
+      "all": {
+        "n": 1626,
+        "accuracy": 0.36162361623616235,
+        "macro_recall": 0.3000471378346619,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.43656343656343655,
+            "recall": 0.5653298835705045,
+            "f1": 0.4926719278466742,
+            "support": 773
+          },
+          "BAJA": {
+            "precision": 0.2416,
+            "recall": 0.3348115299334812,
+            "f1": 0.28066914498141265,
+            "support": 451
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 402
+          }
+        },
+        "breakout": {
+          "precision": 0.7527675276752768,
+          "recall": 1.0,
+          "f1": 0.8589473684210527
+        }
+      },
+      "train": {
+        "n": 914,
+        "accuracy": 0.30196936542669583,
+        "macro_recall": 0.26776476184812986,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.375,
+            "recall": 0.4925373134328358,
+            "f1": 0.42580645161290326,
+            "support": 402
+          },
+          "BAJA": {
+            "precision": 0.20207253886010362,
+            "recall": 0.3107569721115538,
+            "f1": 0.2448979591836735,
+            "support": 251
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 261
+          }
+        },
+        "breakout": {
+          "precision": 0.7144420131291028,
+          "recall": 1.0,
+          "f1": 0.8334396936821953
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.43820224719101125,
+        "macro_recall": 0.33640161725067386,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5052854122621564,
+            "recall": 0.6442048517520216,
+            "f1": 0.566350710900474,
+            "support": 371
+          },
+          "BAJA": {
+            "precision": 0.3054393305439331,
+            "recall": 0.365,
+            "f1": 0.33257403189066054,
+            "support": 200
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 141
+          }
+        },
+        "breakout": {
+          "precision": 0.8019662921348315,
+          "recall": 1.0,
+          "f1": 0.8901013250194856
+        }
+      }
+    },
+    "trend_rsi": {
+      "calibration": {
+        "best_params": {
+          "fast": 10,
+          "slow": 60,
+          "rsi_window": 14,
+          "rsi_low": 45.0,
+          "rsi_high": 55.0
+        },
+        "score": 0.22147413182140324
+      },
+      "all": {
+        "n": 1685,
+        "accuracy": 0.32166172106824925,
+        "macro_recall": 0.3191999829425541,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4724025974025974,
+            "recall": 0.3702290076335878,
+            "f1": 0.41512125534950073,
+            "support": 786
+          },
+          "BAJA": {
+            "precision": 0.19325153374233128,
+            "recall": 0.12883435582822086,
+            "f1": 0.154601226993865,
+            "support": 489
+          },
+          "RANGO": {
+            "precision": 0.253028263795424,
+            "recall": 0.4585365853658537,
+            "f1": 0.32610581092801394,
+            "support": 410
+          }
+        },
+        "breakout": {
+          "precision": 0.7643312101910829,
+          "recall": 0.5647058823529412,
+          "f1": 0.6495263870094723
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.3103802672147996,
+        "macro_recall": 0.31245735182145595,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4440789473684211,
+            "recall": 0.3253012048192771,
+            "f1": 0.37552155771905427,
+            "support": 415
+          },
+          "BAJA": {
+            "precision": 0.16831683168316833,
+            "recall": 0.11764705882352941,
+            "f1": 0.1384928716904277,
+            "support": 289
+          },
+          "RANGO": {
+            "precision": 0.284796573875803,
+            "recall": 0.4944237918215613,
+            "f1": 0.3614130434782608,
+            "support": 269
+          }
+        },
+        "breakout": {
+          "precision": 0.7312252964426877,
+          "recall": 0.5255681818181818,
+          "f1": 0.6115702479338843
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.33707865168539325,
+        "macro_recall": 0.31851869906265734,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5,
+            "recall": 0.42048517520215634,
+            "f1": 0.4568081991215227,
+            "support": 371
+          },
+          "BAJA": {
+            "precision": 0.23387096774193547,
+            "recall": 0.145,
+            "f1": 0.17901234567901234,
+            "support": 200
+          },
+          "RANGO": {
+            "precision": 0.19927536231884058,
+            "recall": 0.3900709219858156,
+            "f1": 0.2637889688249401,
+            "support": 141
+          }
+        },
+        "breakout": {
+          "precision": 0.8027522935779816,
+          "recall": 0.6129597197898424,
+          "f1": 0.6951340615690169
+        }
+      }
+    },
+    "ml": {
+      "logreg": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.39747191011235955,
+          "macro_recall": 0.391226192069227,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.5649122807017544,
+              "recall": 0.4339622641509434,
+              "f1": 0.49085365853658536,
+              "support": 371
+            },
+            "BAJA": {
+              "precision": 0.3821656050955414,
+              "recall": 0.3,
+              "f1": 0.33613445378151263,
+              "support": 200
+            },
+            "RANGO": {
+              "precision": 0.22962962962962963,
+              "recall": 0.4397163120567376,
+              "f1": 0.3017031630170317,
+              "support": 141
+            }
+          },
+          "breakout": {
+            "precision": 0.8212669683257918,
+            "recall": 0.6357267950963222,
+            "f1": 0.7166831194471864
+          }
+        }
+      },
+      "hgb": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.3595505617977528,
+          "macro_recall": 0.32216063543040657,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.5514950166112956,
+              "recall": 0.4474393530997305,
+              "f1": 0.49404761904761907,
+              "support": 371
+            },
+            "BAJA": {
+              "precision": 0.2638888888888889,
+              "recall": 0.285,
+              "f1": 0.27403846153846156,
+              "support": 200
+            },
+            "RANGO": {
+              "precision": 0.16923076923076924,
+              "recall": 0.23404255319148937,
+              "f1": 0.19642857142857145,
+              "support": 141
+            }
+          },
+          "breakout": {
+            "precision": 0.7911025145067698,
+            "recall": 0.7162872154115587,
+            "f1": 0.7518382352941176
+          }
+        }
+      }
+    }
+  },
+  {
+    "ticker": "COME.BA",
+    "n": 1685,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "label_distribution": {
+      "SUBE": 0.5234421364985163,
+      "BAJA": 0.24807121661721068,
+      "RANGO": 0.228486646884273
+    },
+    "split": {
+      "train": {
+        "start": "2019-01-01",
+        "end": "2022-12-31"
+      },
+      "test": {
+        "start": "2023-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    "baseline_always_range": {
+      "all": {
+        "n": 1685,
+        "accuracy": 0.228486646884273,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 882
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 418
+          },
+          "RANGO": {
+            "precision": 0.228486646884273,
+            "recall": 1.0,
+            "f1": 0.3719806763285024,
+            "support": 385
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.27852004110996914,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 496
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 206
+          },
+          "RANGO": {
+            "precision": 0.27852004110996914,
+            "recall": 1.0,
+            "f1": 0.43569131832797425,
+            "support": 271
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.1601123595505618,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 386
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 212
+          },
+          "RANGO": {
+            "precision": 0.1601123595505618,
+            "recall": 1.0,
+            "f1": 0.27602905569007263,
+            "support": 114
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      }
+    },
+    "baseline_momentum": {
+      "all": {
+        "n": 1626,
+        "accuracy": 0.4993849938499385,
+        "macro_recall": 0.3848261526832955,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5881818181818181,
+            "recall": 0.7335600907029478,
+            "f1": 0.6528758829465185,
+            "support": 882
+          },
+          "BAJA": {
+            "precision": 0.31368821292775667,
+            "recall": 0.42091836734693877,
+            "f1": 0.35947712418300654,
+            "support": 392
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 352
+          }
+        },
+        "breakout": {
+          "precision": 0.7835178351783518,
+          "recall": 1.0,
+          "f1": 0.8786206896551725
+        }
+      },
+      "train": {
+        "n": 914,
+        "accuracy": 0.43544857768052514,
+        "macro_recall": 0.3311827956989248,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5512820512820513,
+            "recall": 0.6935483870967742,
+            "f1": 0.6142857142857143,
+            "support": 496
+          },
+          "BAJA": {
+            "precision": 0.18620689655172415,
+            "recall": 0.3,
+            "f1": 0.22978723404255322,
+            "support": 180
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 238
+          }
+        },
+        "breakout": {
+          "precision": 0.7396061269146609,
+          "recall": 1.0,
+          "f1": 0.8503144654088051
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.5814606741573034,
+        "macro_recall": 0.4361863329748754,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.6365546218487395,
+            "recall": 0.7849740932642487,
+            "f1": 0.7030162412993038,
+            "support": 386
+          },
+          "BAJA": {
+            "precision": 0.4703389830508475,
+            "recall": 0.5235849056603774,
+            "f1": 0.4955357142857143,
+            "support": 212
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 114
+          }
+        },
+        "breakout": {
+          "precision": 0.8398876404494382,
+          "recall": 1.0,
+          "f1": 0.9129770992366412
+        }
+      }
+    },
+    "trend_rsi": {
+      "calibration": {
+        "best_params": {
+          "fast": 10,
+          "slow": 60,
+          "rsi_window": 14,
+          "rsi_low": 45.0,
+          "rsi_high": 55.0
+        },
+        "score": 0.31530887879736924
+      },
+      "all": {
+        "n": 1685,
+        "accuracy": 0.4106824925816024,
+        "macro_recall": 0.37036675382540046,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5784810126582278,
+            "recall": 0.518140589569161,
+            "f1": 0.5466507177033494,
+            "support": 882
+          },
+          "BAJA": {
+            "precision": 0.288135593220339,
+            "recall": 0.20334928229665072,
+            "f1": 0.23842917251051896,
+            "support": 418
+          },
+          "RANGO": {
+            "precision": 0.25,
+            "recall": 0.38961038961038963,
+            "f1": 0.30456852791878175,
+            "support": 385
+          }
+        },
+        "breakout": {
+          "precision": 0.783410138248848,
+          "recall": 0.6538461538461539,
+          "f1": 0.7127882599580713
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.40596094552929085,
+        "macro_recall": 0.3528873460125143,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5592105263157895,
+            "recall": 0.5141129032258065,
+            "f1": 0.5357142857142858,
+            "support": 496
+          },
+          "BAJA": {
+            "precision": 0.17777777777777778,
+            "recall": 0.11650485436893204,
+            "f1": 0.14076246334310852,
+            "support": 206
+          },
+          "RANGO": {
+            "precision": 0.3036649214659686,
+            "recall": 0.4280442804428044,
+            "f1": 0.3552833078101072,
+            "support": 271
+          }
+        },
+        "breakout": {
+          "precision": 0.7377326565143824,
+          "recall": 0.6210826210826211,
+          "f1": 0.674400618716164
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.41713483146067415,
+        "macro_recall": 0.3697658417559524,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.6047904191616766,
+            "recall": 0.5233160621761658,
+            "f1": 0.5611111111111111,
+            "support": 386
+          },
+          "BAJA": {
+            "precision": 0.38125,
+            "recall": 0.28773584905660377,
+            "f1": 0.3279569892473118,
+            "support": 212
+          },
+          "RANGO": {
+            "precision": 0.1559633027522936,
+            "recall": 0.2982456140350877,
+            "f1": 0.20481927710843376,
+            "support": 114
+          }
+        },
+        "breakout": {
+          "precision": 0.8380566801619433,
+          "recall": 0.6923076923076923,
+          "f1": 0.7582417582417582
+        }
+      }
+    },
+    "ml": {
+      "logreg": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.300561797752809,
+          "macro_recall": 0.30773374518840196,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.5,
+              "recall": 0.3471502590673575,
+              "f1": 0.40978593272171254,
+              "support": 386
+            },
+            "BAJA": {
+              "precision": 0.16756756756756758,
+              "recall": 0.14622641509433962,
+              "f1": 0.1561712846347607,
+              "support": 212
+            },
+            "RANGO": {
+              "precision": 0.1891891891891892,
+              "recall": 0.4298245614035088,
+              "f1": 0.26273458445040215,
+              "support": 114
+            }
+          },
+          "breakout": {
+            "precision": 0.8565121412803532,
+            "recall": 0.6488294314381271,
+            "f1": 0.7383444338725025
+          }
+        }
+      },
+      "hgb": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.4199438202247191,
+          "macro_recall": 0.35280140341729943,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.5920398009950248,
+              "recall": 0.616580310880829,
+              "f1": 0.6040609137055838,
+              "support": 386
+            },
+            "BAJA": {
+              "precision": 0.35384615384615387,
+              "recall": 0.10849056603773585,
+              "f1": 0.16606498194945848,
+              "support": 212
+            },
+            "RANGO": {
+              "precision": 0.15510204081632653,
+              "recall": 0.3333333333333333,
+              "f1": 0.2116991643454039,
+              "support": 114
+            }
+          },
+          "breakout": {
+            "precision": 0.8372591006423983,
+            "recall": 0.6538461538461539,
+            "f1": 0.7342723004694836
+          }
+        }
+      }
+    }
+  },
+  {
+    "ticker": "MIRG.BA",
+    "n": 1685,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "label_distribution": {
+      "SUBE": 0.48189910979228484,
+      "BAJA": 0.22136498516320474,
+      "RANGO": 0.29673590504451036
+    },
+    "split": {
+      "train": {
+        "start": "2019-01-01",
+        "end": "2022-12-31"
+      },
+      "test": {
+        "start": "2023-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    "baseline_always_range": {
+      "all": {
+        "n": 1685,
+        "accuracy": 0.29673590504451036,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 812
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 373
+          },
+          "RANGO": {
+            "precision": 0.29673590504451036,
+            "recall": 1.0,
+            "f1": 0.45766590389016015,
+            "support": 500
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.2949640287769784,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 475
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 211
+          },
+          "RANGO": {
+            "precision": 0.2949640287769784,
+            "recall": 1.0,
+            "f1": 0.45555555555555555,
+            "support": 287
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.2991573033707865,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 337
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 162
+          },
+          "RANGO": {
+            "precision": 0.2991573033707865,
+            "recall": 1.0,
+            "f1": 0.46054054054054056,
+            "support": 213
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      }
+    },
+    "baseline_momentum": {
+      "all": {
+        "n": 1626,
+        "accuracy": 0.37392373923739236,
+        "macro_recall": 0.30948037994774497,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.47560975609756095,
+            "recall": 0.6313823163138231,
+            "f1": 0.5425361155698235,
+            "support": 803
+          },
+          "BAJA": {
+            "precision": 0.18035714285714285,
+            "recall": 0.29705882352941176,
+            "f1": 0.22444444444444447,
+            "support": 340
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 483
+          }
+        },
+        "breakout": {
+          "precision": 0.7029520295202952,
+          "recall": 1.0,
+          "f1": 0.8255687973997833
+        }
+      },
+      "train": {
+        "n": 914,
+        "accuracy": 0.387308533916849,
+        "macro_recall": 0.308771760621112,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5117056856187291,
+            "recall": 0.6566523605150214,
+            "f1": 0.5751879699248119,
+            "support": 466
+          },
+          "BAJA": {
+            "precision": 0.1518987341772152,
+            "recall": 0.2696629213483146,
+            "f1": 0.194331983805668,
+            "support": 178
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 270
+          }
+        },
+        "breakout": {
+          "precision": 0.7045951859956237,
+          "recall": 1.0,
+          "f1": 0.8267008985879333
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.35674157303370785,
+        "macro_recall": 0.30786655432220883,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.42948717948717946,
+            "recall": 0.5964391691394659,
+            "f1": 0.4993788819875777,
+            "support": 337
+          },
+          "BAJA": {
+            "precision": 0.21721311475409835,
+            "recall": 0.3271604938271605,
+            "f1": 0.26108374384236455,
+            "support": 162
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 213
+          }
+        },
+        "breakout": {
+          "precision": 0.7008426966292135,
+          "recall": 1.0,
+          "f1": 0.8241123038810899
+        }
+      }
+    },
+    "trend_rsi": {
+      "calibration": {
+        "best_params": {
+          "fast": 10,
+          "slow": 60,
+          "rsi_window": 14,
+          "rsi_low": 45.0,
+          "rsi_high": 55.0
+        },
+        "score": 0.3131803442254926
+      },
+      "all": {
+        "n": 1685,
+        "accuracy": 0.37566765578635014,
+        "macro_recall": 0.32966391526565325,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.528178243774574,
+            "recall": 0.4963054187192118,
+            "f1": 0.5117460317460317,
+            "support": 812
+          },
+          "BAJA": {
+            "precision": 0.16,
+            "recall": 0.128686327077748,
+            "f1": 0.1426448736998514,
+            "support": 373
+          },
+          "RANGO": {
+            "precision": 0.29260450160771706,
+            "recall": 0.364,
+            "f1": 0.3244206773618538,
+            "support": 500
+          }
+        },
+        "breakout": {
+          "precision": 0.7008466603951082,
+          "recall": 0.6286919831223629,
+          "f1": 0.6628113879003559
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.3854059609455293,
+        "macro_recall": 0.3249309147333714,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.5736607142857143,
+            "recall": 0.5410526315789473,
+            "f1": 0.5568797399783315,
+            "support": 475
+          },
+          "BAJA": {
+            "precision": 0.1111111111111111,
+            "recall": 0.08530805687203792,
+            "f1": 0.096514745308311,
+            "support": 211
+          },
+          "RANGO": {
+            "precision": 0.27548209366391185,
+            "recall": 0.34843205574912894,
+            "f1": 0.3076923076923077,
+            "support": 287
+          }
+        },
+        "breakout": {
+          "precision": 0.6934426229508197,
+          "recall": 0.6166180758017493,
+          "f1": 0.6527777777777778
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.36235955056179775,
+        "macro_recall": 0.3344653774572555,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4634920634920635,
+            "recall": 0.4332344213649852,
+            "f1": 0.4478527607361964,
+            "support": 337
+          },
+          "BAJA": {
+            "precision": 0.21739130434782608,
+            "recall": 0.18518518518518517,
+            "f1": 0.19999999999999998,
+            "support": 162
+          },
+          "RANGO": {
+            "precision": 0.3166023166023166,
+            "recall": 0.38497652582159625,
+            "f1": 0.34745762711864403,
+            "support": 213
+          }
+        },
+        "breakout": {
+          "precision": 0.7108167770419426,
+          "recall": 0.6452905811623246,
+          "f1": 0.676470588235294
+        }
+      }
+    },
+    "ml": {
+      "logreg": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.3693820224719101,
+          "macro_recall": 0.36135039345498937,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.5528455284552846,
+              "recall": 0.4035608308605341,
+              "f1": 0.46655231560891935,
+              "support": 337
+            },
+            "BAJA": {
+              "precision": 0.22709163346613545,
+              "recall": 0.35185185185185186,
+              "f1": 0.2760290556900726,
+              "support": 162
+            },
+            "RANGO": {
+              "precision": 0.32558139534883723,
+              "recall": 0.3286384976525822,
+              "f1": 0.3271028037383178,
+              "support": 213
+            }
+          },
+          "breakout": {
+            "precision": 0.7122736418511066,
+            "recall": 0.7094188376753507,
+            "f1": 0.7108433734939759
+          }
+        }
+      },
+      "hgb": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.4353932584269663,
+          "macro_recall": 0.36607833738457907,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.5044052863436124,
+              "recall": 0.6795252225519288,
+              "f1": 0.5790139064475348,
+              "support": 337
+            },
+            "BAJA": {
+              "precision": 0.29213483146067415,
+              "recall": 0.16049382716049382,
+              "f1": 0.20717131474103587,
+              "support": 162
+            },
+            "RANGO": {
+              "precision": 0.3254437869822485,
+              "recall": 0.25821596244131456,
+              "f1": 0.28795811518324604,
+              "support": 213
+            }
+          },
+          "breakout": {
+            "precision": 0.7090239410681399,
+            "recall": 0.7715430861723447,
+            "f1": 0.7389635316698655
+          }
+        }
+      }
+    }
+  },
+  {
+    "ticker": "CVH.BA",
+    "n": 1685,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "label_distribution": {
+      "SUBE": 0.4682492581602374,
+      "BAJA": 0.2795252225519288,
+      "RANGO": 0.2522255192878338
+    },
+    "split": {
+      "train": {
+        "start": "2019-01-01",
+        "end": "2022-12-31"
+      },
+      "test": {
+        "start": "2023-01-01",
+        "end": "2025-12-31"
+      }
+    },
+    "baseline_always_range": {
+      "all": {
+        "n": 1685,
+        "accuracy": 0.2522255192878338,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 789
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 471
+          },
+          "RANGO": {
+            "precision": 0.2522255192878338,
+            "recall": 1.0,
+            "f1": 0.4028436018957346,
+            "support": 425
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.2579650565262076,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 431
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 291
+          },
+          "RANGO": {
+            "precision": 0.2579650565262076,
+            "recall": 1.0,
+            "f1": 0.41013071895424835,
+            "support": 251
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.2443820224719101,
+        "macro_recall": 0.3333333333333333,
+        "per_class": {
+          "SUBE": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 358
+          },
+          "BAJA": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 180
+          },
+          "RANGO": {
+            "precision": 0.2443820224719101,
+            "recall": 1.0,
+            "f1": 0.39277652370203164,
+            "support": 174
+          }
+        },
+        "breakout": {
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN
+        }
+      }
+    },
+    "baseline_momentum": {
+      "all": {
+        "n": 1626,
+        "accuracy": 0.3370233702337023,
+        "macro_recall": 0.27151753814571367,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.41730038022813687,
+            "recall": 0.5628205128205128,
+            "f1": 0.47925764192139736,
+            "support": 780
+          },
+          "BAJA": {
+            "precision": 0.18989547038327526,
+            "recall": 0.2517321016166282,
+            "f1": 0.21648460774577954,
+            "support": 433
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 413
+          }
+        },
+        "breakout": {
+          "precision": 0.7460024600246002,
+          "recall": 1.0,
+          "f1": 0.8545262416343783
+        }
+      },
+      "train": {
+        "n": 914,
+        "accuracy": 0.30306345733041573,
+        "macro_recall": 0.24992975291759548,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.38045375218150085,
+            "recall": 0.5165876777251185,
+            "f1": 0.43819095477386927,
+            "support": 422
+          },
+          "BAJA": {
+            "precision": 0.17302052785923755,
+            "recall": 0.233201581027668,
+            "f1": 0.19865319865319864,
+            "support": 253
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 239
+          }
+        },
+        "breakout": {
+          "precision": 0.7385120350109409,
+          "recall": 1.0,
+          "f1": 0.8495909376966645
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.3806179775280899,
+        "macro_recall": 0.2983654045106559,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4613778705636743,
+            "recall": 0.61731843575419,
+            "f1": 0.5280764635603346,
+            "support": 358
+          },
+          "BAJA": {
+            "precision": 0.2145922746781116,
+            "recall": 0.2777777777777778,
+            "f1": 0.24213075060532688,
+            "support": 180
+          },
+          "RANGO": {
+            "precision": NaN,
+            "recall": 0.0,
+            "f1": NaN,
+            "support": 174
+          }
+        },
+        "breakout": {
+          "precision": 0.7556179775280899,
+          "recall": 1.0,
+          "f1": 0.8608
+        }
+      }
+    },
+    "trend_rsi": {
+      "calibration": {
+        "best_params": {
+          "fast": 10,
+          "slow": 60,
+          "rsi_window": 14,
+          "rsi_low": 45.0,
+          "rsi_high": 55.0
+        },
+        "score": 0.22224348394606963
+      },
+      "all": {
+        "n": 1685,
+        "accuracy": 0.31750741839762614,
+        "macro_recall": 0.31929110823973256,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.4165341812400636,
+            "recall": 0.3320659062103929,
+            "f1": 0.36953455571227073,
+            "support": 789
+          },
+          "BAJA": {
+            "precision": 0.23684210526315788,
+            "recall": 0.15286624203821655,
+            "f1": 0.1858064516129032,
+            "support": 471
+          },
+          "RANGO": {
+            "precision": 0.26728723404255317,
+            "recall": 0.47294117647058825,
+            "f1": 0.34154630416312665,
+            "support": 425
+          }
+        },
+        "breakout": {
+          "precision": 0.759914255091104,
+          "recall": 0.5626984126984127,
+          "f1": 0.6466028271773826
+        }
+      },
+      "train": {
+        "n": 973,
+        "accuracy": 0.2846865364850976,
+        "macro_recall": 0.2929166386997702,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.3520710059171598,
+            "recall": 0.27610208816705334,
+            "f1": 0.30949284785435627,
+            "support": 431
+          },
+          "BAJA": {
+            "precision": 0.2552083333333333,
+            "recall": 0.16838487972508592,
+            "f1": 0.2028985507246377,
+            "support": 291
+          },
+          "RANGO": {
+            "precision": 0.24604966139954854,
+            "recall": 0.4342629482071713,
+            "f1": 0.31412103746397696,
+            "support": 251
+          }
+        },
+        "breakout": {
+          "precision": 0.7320754716981132,
+          "recall": 0.5373961218836565,
+          "f1": 0.619808306709265
+        }
+      },
+      "test": {
+        "n": 712,
+        "accuracy": 0.36235955056179775,
+        "macro_recall": 0.35198491691460293,
+        "per_class": {
+          "SUBE": {
+            "precision": 0.49140893470790376,
+            "recall": 0.3994413407821229,
+            "f1": 0.44067796610169485,
+            "support": 358
+          },
+          "BAJA": {
+            "precision": 0.20535714285714285,
+            "recall": 0.12777777777777777,
+            "f1": 0.15753424657534246,
+            "support": 180
+          },
+          "RANGO": {
+            "precision": 0.2977346278317152,
+            "recall": 0.5287356321839081,
+            "f1": 0.380952380952381,
+            "support": 174
+          }
+        },
+        "breakout": {
+          "precision": 0.7965260545905707,
+          "recall": 0.5966542750929368,
+          "f1": 0.6822529224229543
+        }
+      }
+    },
+    "ml": {
+      "logreg": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.37640449438202245,
+          "macro_recall": 0.3919154947665832,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.6987951807228916,
+              "recall": 0.3240223463687151,
+              "f1": 0.4427480916030534,
+              "support": 358
+            },
+            "BAJA": {
+              "precision": 0.29842931937172773,
+              "recall": 0.6333333333333333,
+              "f1": 0.4056939501779359,
+              "support": 180
+            },
+            "RANGO": {
+              "precision": 0.23170731707317074,
+              "recall": 0.21839080459770116,
+              "f1": 0.22485207100591714,
+              "support": 174
+            }
+          },
+          "breakout": {
+            "precision": 0.7518248175182481,
+            "recall": 0.7657992565055762,
+            "f1": 0.7587476979742173
+          }
+        }
+      },
+      "hgb": {
+        "test": {
+          "n": 712,
+          "accuracy": 0.39747191011235955,
+          "macro_recall": 0.330981684824875,
+          "per_class": {
+            "SUBE": {
+              "precision": 0.5059665871121718,
+              "recall": 0.5921787709497207,
+              "f1": 0.5456885456885456,
+              "support": 358
+            },
+            "BAJA": {
+              "precision": 0.25,
+              "recall": 0.2111111111111111,
+              "f1": 0.2289156626506024,
+              "support": 180
+            },
+            "RANGO": {
+              "precision": 0.23404255319148937,
+              "recall": 0.1896551724137931,
+              "f1": 0.20952380952380953,
+              "support": 174
+            }
+          },
+          "breakout": {
+            "precision": 0.7530647985989493,
+            "recall": 0.7992565055762082,
+            "f1": 0.7754733994589721
+          }
+        }
+      }
+    }
+  }
+]

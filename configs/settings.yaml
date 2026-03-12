@@ -1,0 +1,12 @@
+project:
+  profile: t
+runtime:
+  execution_mode: paper
+  horizon_default: swing
+  universe_default: MIX
+llm:
+  enabled: true
+  role: explain_and_orchestrate_not_compute
+persistence:
+  type: sqlite
+  path: db/debate_trading.sqlite

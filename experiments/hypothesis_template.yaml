@@ -1,0 +1,32 @@
+hypothesis:
+  id: H001
+  statement: "Cost-aware momentum only trades when expected range exceeds costs."
+  rationale: "High commissions and slippage in BYMA require a cost gate; ATR proxy can filter low-advantage trades."
+
+data:
+  ticker: SPY
+  period: 10y
+  start: null
+  end: null
+
+splits:
+  in_sample:
+    start: 2015-01-01
+    end: 2021-12-31
+  out_sample:
+    start: 2022-01-01
+    end: 2025-12-31
+  walk_forward:
+    train_years: 3
+    test_years: 1
+
+strategies:
+  - cost_aware_mom
+
+costs:
+  slippage_bps: 10.0
+  commission_bps: 10.0
+  rollover_bps_per_year: 0.0
+
+position:
+  position_size_pct: 5.0

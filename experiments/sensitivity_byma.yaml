@@ -1,0 +1,47 @@
+hypotheses:
+  - id: H_BYMA_002_SENS
+    strategy: vol_compression_breakout
+    market: BYMA
+    tickers: ["GGAL.BA", "YPFD.BA", "PAMP.BA", "TXAR.BA", "ALUA.BA", "TGSU2.BA", "LOMA.BA", "CEPU.BA", "COME.BA", "BYMA.BA", "BBAR.BA", "BMA.BA", "SUPV.BA", "EDN.BA", "TRAN.BA"]
+    params:
+      low_rank: [0.25, 0.35]
+      high_rank: [0.5]
+      breakout_window: [10, 15]
+    splits:
+      in_sample:
+        start: 2015-01-01
+        end: 2019-12-31
+      out_sample:
+        start: 2020-01-01
+        end: 2021-12-31
+    costs:
+      slippage_bps: 10.0
+      commission_buy_pct: 0.005
+      market_fee_buy_pct: 0.002
+      commission_sell_pct: 0.005
+      market_fee_sell_pct: 0.002
+      rollover_bps_per_year: 0.0
+
+  - id: H_BYMA_003_SENS
+    strategy: vol_breakout_volume
+    market: BYMA
+    tickers: ["GGAL.BA", "YPFD.BA", "PAMP.BA", "TXAR.BA", "ALUA.BA", "TGSU2.BA", "LOMA.BA", "CEPU.BA", "COME.BA", "BYMA.BA", "BBAR.BA", "BMA.BA", "SUPV.BA", "EDN.BA", "TRAN.BA"]
+    params:
+      low_rank: [0.25, 0.35]
+      high_rank: [0.5]
+      breakout_window: [10, 15]
+      vol_z: [0.0, 0.5]
+    splits:
+      in_sample:
+        start: 2015-01-01
+        end: 2019-12-31
+      out_sample:
+        start: 2020-01-01
+        end: 2021-12-31
+    costs:
+      slippage_bps: 10.0
+      commission_buy_pct: 0.005
+      market_fee_buy_pct: 0.002
+      commission_sell_pct: 0.005
+      market_fee_sell_pct: 0.002
+      rollover_bps_per_year: 0.0

@@ -1,0 +1,79 @@
+{
+  "project": {
+    "name": "Debate_trading",
+    "profile": "t",
+    "primary_goal": "precision-first multi-agent trading research and decision support",
+    "assumptions": {
+      "universe_default": "MIX",
+      "horizon_default": "swing",
+      "execution_mode": "paper",
+      "data_source_primary": "yfinance",
+      "llm_role": "explain_and_orchestrate_not_compute"
+    }
+  },
+  "tickets": [
+    {
+      "id": "T-001",
+      "title": "Define objective, universe, horizon, and evaluation metrics for precision",
+      "priority": "P0",
+      "status": "open",
+      "acceptance": [
+        "A single written objective statement",
+        "Universe + horizon defaults defined",
+        "Precision metric defined (reproducibility, data correctness, or directional accuracy)"
+      ]
+    },
+    {
+      "id": "T-002",
+      "title": "Introduce structured Result contract (decision/evidence/warnings/data_used)",
+      "priority": "P0",
+      "status": "open",
+      "acceptance": [
+        "All agents return the same structured result keys",
+        "CLI renders result deterministically"
+      ]
+    },
+    {
+      "id": "T-003",
+      "title": "Deterministic technical engine (indicators + rules) without code generation",
+      "priority": "P0",
+      "status": "open",
+      "acceptance": [
+        "No LLM-generated python is executed for core calculations",
+        "Indicators computed by library code",
+        "Same input produces same output"
+      ]
+    },
+    {
+      "id": "T-004",
+      "title": "Persistence layer for auditability (runs, inputs, outputs, data snapshot)",
+      "priority": "P1",
+      "status": "open",
+      "acceptance": [
+        "Each run gets a run_id",
+        "Inputs/outputs stored",
+        "Queryable history"
+      ]
+    },
+    {
+      "id": "T-005",
+      "title": "Improve ticker parsing and intent routing (shared utility)",
+      "priority": "P1",
+      "status": "open",
+      "acceptance": [
+        "Single ticker parser used across CLI and agents",
+        "Unit tests for common phrases and tickers"
+      ]
+    },
+    {
+      "id": "T-006",
+      "title": "Tests: unit for parsing + indicator calculations; synthetic e2e for CLI",
+      "priority": "P1",
+      "status": "open",
+      "acceptance": [
+        "pytest runs green",
+        "Core indicator calculations tested"
+      ]
+    }
+  ]
+}

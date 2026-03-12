@@ -1,0 +1,97 @@
+hypotheses:
+  - id: H_BYMA_001
+    statement: "Cost-aware momentum in high-friction BYMA outperforms naive momentum on risk-adjusted returns."
+    rationale: "High commissions and slippage in BYMA make low-range moves untradeable; filtering trades by expected range (ATR) preserves only edges that can pay costs."
+    market: "BYMA"
+    tickers: ["GGAL.BA", "YPFD.BA", "PAMP.BA"]
+    strategies: ["cost_aware_mom", "trend_mom"]
+    splits:
+      in_sample:
+        start: 2015-01-01
+        end: 2019-12-31
+      out_sample:
+        start: 2020-01-01
+        end: 2024-12-31
+      walk_forward:
+        train_years: 5
+        test_years: 2
+    costs:
+      slippage_bps: 10.0
+      commission_buy_pct: 0.005
+      market_fee_buy_pct: 0.002
+      commission_sell_pct: 0.005
+      market_fee_sell_pct: 0.002
+      rollover_bps_per_year: 0.0
+    active: false
+  - id: H_BYMA_002
+    statement: "Volatility compression followed by breakout has positive expectancy in liquid BYMA names."
+    rationale: "Liquidity clustering in GGAL/YPFD/PAMP leads to volatility compression periods that precede directional expansion; retail can exploit without competing on microseconds."
+    market: "BYMA"
+    tickers: ["GGAL.BA", "YPFD.BA", "PAMP.BA", "TXAR.BA", "ALUA.BA", "TGSU2.BA", "LOMA.BA", "CEPU.BA", "COME.BA", "BYMA.BA", "BBAR.BA", "BMA.BA", "SUPV.BA", "EDN.BA", "TRAN.BA"]
+    strategies: ["byma_combo_loose"]
+    splits:
+      in_sample:
+        start: 2015-01-01
+        end: 2019-12-31
+      out_sample:
+        start: 2020-01-01
+        end: 2024-12-31
+      walk_forward:
+        train_years: 5
+        test_years: 2
+    costs:
+      slippage_bps: 10.0
+      commission_buy_pct: 0.005
+      market_fee_buy_pct: 0.002
+      commission_sell_pct: 0.005
+      market_fee_sell_pct: 0.002
+      rollover_bps_per_year: 0.0
+    active: true
+  - id: H_BYMA_003
+    statement: "Breakout with volume confirmation improves stability versus breakout alone in BYMA."
+    rationale: "In thin markets, false breakouts are common; a volume z-score filter proxies for genuine flow and reduces whipsaws."
+    market: "BYMA"
+    tickers: ["GGAL.BA", "YPFD.BA", "PAMP.BA", "TXAR.BA", "ALUA.BA", "TGSU2.BA", "LOMA.BA", "CEPU.BA", "COME.BA", "BYMA.BA", "BBAR.BA", "BMA.BA", "SUPV.BA", "EDN.BA", "TRAN.BA"]
+    strategies: ["byma_combo_loose"]
+    splits:
+      in_sample:
+        start: 2015-01-01
+        end: 2019-12-31
+      out_sample:
+        start: 2020-01-01
+        end: 2021-12-31
+      walk_forward:
+        train_years: 5
+        test_years: 2
+    costs:
+      slippage_bps: 10.0
+      commission_buy_pct: 0.005
+      market_fee_buy_pct: 0.002
+      commission_sell_pct: 0.005
+      market_fee_sell_pct: 0.002
+      rollover_bps_per_year: 0.0
+    active: true
+  - id: H_BYMA_004
+    statement: "Dual momentum with volatility targeting yields higher stability than fixed sizing in BYMA."
+    rationale: "Volatility in Argentina is structurally high and regime shifts are frequent; dynamic sizing reduces drawdowns while keeping exposure during calm periods."
+    market: "BYMA"
+    tickers: ["GGAL.BA", "YPFD.BA", "PAMP.BA"]
+    strategies: ["dual_mom_voltarget", "dual_mom"]
+    splits:
+      in_sample:
+        start: 2015-01-01
+        end: 2019-12-31
+      out_sample:
+        start: 2020-01-01
+        end: 2021-12-31
+      walk_forward:
+        train_years: 5
+        test_years: 2
+    costs:
+      slippage_bps: 10.0
+      commission_buy_pct: 0.005
+      market_fee_buy_pct: 0.002
+      commission_sell_pct: 0.005
+      market_fee_sell_pct: 0.002
+      rollover_bps_per_year: 0.0
+    active: false

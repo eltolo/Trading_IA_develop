@@ -1,0 +1,132 @@
+[
+  {
+    "ticker": "SPY",
+    "n": 1740,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "baseline_always_range": {
+      "accuracy": 0.7557471264367817,
+      "macro_recall": 0.3333333333333333,
+      "recall": {
+        "SUBE": 0.0,
+        "BAJA": 0.0,
+        "RANGO": 1.0
+      }
+    },
+    "baseline_momentum": {
+      "accuracy": 0.09577632361689471,
+      "macro_recall": 0.24652883348535523,
+      "recall": {
+        "SUBE": 0.47035573122529645,
+        "BAJA": 0.2692307692307692,
+        "RANGO": 0.0
+      }
+    }
+  },
+  {
+    "ticker": "QQQ",
+    "n": 1740,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "baseline_always_range": {
+      "accuracy": 0.5827586206896552,
+      "macro_recall": 0.3333333333333333,
+      "recall": {
+        "SUBE": 0.0,
+        "BAJA": 0.0,
+        "RANGO": 1.0
+      }
+    },
+    "baseline_momentum": {
+      "accuracy": 0.20285544318857823,
+      "macro_recall": 0.2872475816108384,
+      "recall": {
+        "SUBE": 0.5824634655532359,
+        "BAJA": 0.27927927927927926,
+        "RANGO": 0.0
+      }
+    }
+  },
+  {
+    "ticker": "AAPL",
+    "n": 1740,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "baseline_always_range": {
+      "accuracy": 0.4017241379310345,
+      "macro_recall": 0.3333333333333333,
+      "recall": {
+        "SUBE": 0.0,
+        "BAJA": 0.0,
+        "RANGO": 1.0
+      }
+    },
+    "baseline_momentum": {
+      "accuracy": 0.30636525877453896,
+      "macro_recall": 0.32088781304823555,
+      "recall": {
+        "SUBE": 0.6012176560121766,
+        "BAJA": 0.3614457831325301,
+        "RANGO": 0.0
+      }
+    }
+  },
+  {
+    "ticker": "MSFT",
+    "n": 1740,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "baseline_always_range": {
+      "accuracy": 0.5551724137931034,
+      "macro_recall": 0.3333333333333333,
+      "recall": {
+        "SUBE": 0.0,
+        "BAJA": 0.0,
+        "RANGO": 1.0
+      }
+    },
+    "baseline_momentum": {
+      "accuracy": 0.2581796549672814,
+      "macro_recall": 0.33291618722861005,
+      "recall": {
+        "SUBE": 0.7240704500978473,
+        "BAJA": 0.27467811158798283,
+        "RANGO": 0.0
+      }
+    }
+  },
+  {
+    "ticker": "BTC-USD",
+    "n": 2537,
+    "cfg": {
+      "horizon_days": 20,
+      "band_pct": 0.05
+    },
+    "baseline_always_range": {
+      "accuracy": 0.3512022073314939,
+      "macro_recall": 0.3333333333333333,
+      "recall": {
+        "SUBE": 0.0,
+        "BAJA": 0.0,
+        "RANGO": 1.0
+      }
+    },
+    "baseline_momentum": {
+      "accuracy": 0.3341404358353511,
+      "macro_recall": 0.33447512427419684,
+      "recall": {
+        "SUBE": 0.5675675675675675,
+        "BAJA": 0.43585780525502316,
+        "RANGO": 0.0
+      }
+    }
+  }
+]

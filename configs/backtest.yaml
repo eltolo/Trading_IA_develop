@@ -1,0 +1,12 @@
+initial_capital: 100000.0
+position_size_pct: 5.0
+stop_lookback: 10
+slippage_bps: 10.0
+commission_bps: 0.0
+byma:
+  commission_buy_pct: 0.005
+  market_fee_buy_pct: 0.002
+  commission_sell_pct: 0.005
+  market_fee_sell_pct: 0.002
+  intraday_sell_bonus: true
+  intraday_sell_bonus_waives: all
